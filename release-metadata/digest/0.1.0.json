@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "digest",
+  "noticeComponents": [
+    {
+      "id": "digest@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "monocypher-blake2b",
+      "spdx": "BSD-2-Clause"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-digest/releases/download/v0.1.0/digest-0.1.0.licenses.json",
+  "noticesBlake2b256": "9381aeea5fc8f51255e8739af2cf7eb5acffd425da16a90612a15a93f80301b0",
+  "noticesSha256": "b25a1d10e5c4efa2ed79a4e09b5928f3c98f2da34b7b531f5f1823bd8c057f9e",
+  "repository": "https://github.com/mali5820k/clyth-digest",
+  "repositoryName": "clyth-digest",
+  "scope": "Unkeyed public-data BLAKE2b-256.",
+  "source": "https://github.com/mali5820k/clyth-digest/releases/download/v0.1.0/digest-0.1.0.zip",
+  "sourceBlake2b256": "4e5579cc20b667aed753e8921fd0cb4f08c9891cb9f70a18f8b0cfad7af89f33",
+  "sourceSha256": "4aa230f2f16feda88657e13a9c3e8ee3e834b695584ff94c10f6cd697fd16f8b",
+  "status": "qualified",
+  "version": "0.1.0"
+}

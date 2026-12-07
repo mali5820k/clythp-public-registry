@@ -1,0 +1,25 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "h2wire@0.1.0"
+  ],
+  "license": "MIT",
+  "name": "web",
+  "noticeComponents": [
+    {
+      "id": "web@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.licenses.json",
+  "noticesBlake2b256": "f13592a31f3ceeb8666e78ba987c5451baa7ec667ca70dafabae817beec06cb6",
+  "noticesSha256": "403a646638acfbfa4b1b7c6b22c902d87941c1eca98b229c4eb686881abe52e8",
+  "repository": "https://github.com/mali5820k/clyth-http",
+  "repositoryName": "clyth-http",
+  "scope": "Linux HTTP/1.1 and HTTP/2 application framework.",
+  "source": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.zip",
+  "sourceBlake2b256": "649584068f6d94310e94bf7675c77ebc8f816125bd8a75e52248c0f3e9b850fc",
+  "sourceSha256": "692311fe3d117aff39eb4c9461d25c94d323bee1bc56f983a098bf45ec3161cf",
+  "status": "experimental",
+  "version": "0.1.0"
+}

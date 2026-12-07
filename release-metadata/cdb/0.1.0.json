@@ -1,0 +1,23 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "cdb",
+  "noticeComponents": [
+    {
+      "id": "cdb@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.licenses.json",
+  "noticesBlake2b256": "8222fafc646459bf18f7573dd709174270ecb6c95f475acb28b9dee966a0fc48",
+  "noticesSha256": "e5ebf13fd431cc2fabdd079e7c7748e7688c902492101fa4ccff253a4534cbbb",
+  "repository": "https://github.com/mali5820k/clyth-cdb",
+  "repositoryName": "clyth-cdb",
+  "scope": "Trace debugger engine and source-debugger helpers.",
+  "source": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.zip",
+  "sourceBlake2b256": "45b23dd29e5ad6d90631e801401924f1b3d8246667b97133aaa69f7301533132",
+  "sourceSha256": "1647bc7d3aefce7febcfde96393c9d8bad452e0e2651f9ae9838faaae49996b6",
+  "status": "experimental",
+  "version": "0.1.0"
+}

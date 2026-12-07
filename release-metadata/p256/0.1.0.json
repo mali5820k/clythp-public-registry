@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "p256",
+  "noticeComponents": [
+    {
+      "id": "bearssl-i31-p256-ecdh",
+      "spdx": "MIT"
+    },
+    {
+      "id": "p256@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-p256/releases/download/v0.1.0/p256-0.1.0.licenses.json",
+  "noticesBlake2b256": "edb432840469b932764a01e17d753fcf6b33d44280fd8214f6120dc67275bb28",
+  "noticesSha256": "b1d0ea2e1c1e49bb45d95ff2b8fc2dd918289ce68eb29370df7492702000f206",
+  "repository": "https://github.com/mali5820k/clyth-p256",
+  "repositoryName": "clyth-p256",
+  "scope": "Native secp256r1 ECDH; the candidate remains under security review.",
+  "source": "https://github.com/mali5820k/clyth-p256/releases/download/v0.1.0/p256-0.1.0.zip",
+  "sourceBlake2b256": "4040d19776d031e9fcafdd0fdc8517500f7d1eab47332672fafec94f9ebd85f4",
+  "sourceSha256": "d4f5615fd3f91f6a7d1c39b2f418475e22d4fa7672d5ddfb9e4fbab8e7a05078",
+  "status": "experimental",
+  "version": "0.1.0"
+}

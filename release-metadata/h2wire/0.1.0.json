@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "h2wire",
+  "noticeComponents": [
+    {
+      "id": "h2o",
+      "spdx": "MIT"
+    },
+    {
+      "id": "h2wire@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-h2o/releases/download/v0.1.0/h2wire-0.1.0.licenses.json",
+  "noticesBlake2b256": "994b53c4306c254863a36424918ec43071f4971a20cbf5cf3578585687c70e7e",
+  "noticesSha256": "dbb72b4d9d5c81539422616e326e232e10293349513880684d051586f04b35c6",
+  "repository": "https://github.com/mali5820k/clyth-h2o",
+  "repositoryName": "clyth-h2o",
+  "scope": "SDK HTTP/2 protocol module.",
+  "source": "https://github.com/mali5820k/clyth-h2o/releases/download/v0.1.0/h2wire-0.1.0.zip",
+  "sourceBlake2b256": "575b998dc06621c7dcc6076426e902878f6f9cd7b7693913d4babb49429f2243",
+  "sourceSha256": "9cce0114367947c08defba275d6139667379b8cfca5fa229fba94e3a8d3bd5c4",
+  "status": "qualified",
+  "version": "0.1.0"
+}

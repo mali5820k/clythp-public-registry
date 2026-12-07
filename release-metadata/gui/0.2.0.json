@@ -1,0 +1,23 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "gui",
+  "noticeComponents": [
+    {
+      "id": "gui@0.2.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.licenses.json",
+  "noticesBlake2b256": "a5029457fa7f7b8fb89d8450baef399f7a7391e237252ce5aaa5e5faf5d5dda1",
+  "noticesSha256": "077a99024ab6c7042c9005a632c67460f3d18a694cbba515476bd05a622a78e8",
+  "repository": "https://github.com/mali5820k/clyth-gui",
+  "repositoryName": "clyth-gui",
+  "scope": "GUI event and command module. The window presenter is a separate native tool.",
+  "source": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.zip",
+  "sourceBlake2b256": "548d09fb237328447492f947fb4e0eba21edb27b43c90d72ed9cf53285a69ada",
+  "sourceSha256": "a52190dbb59774cd28e79c833b07792d733629854c02aad38136e55303c925d9",
+  "status": "experimental",
+  "version": "0.2.0"
+}

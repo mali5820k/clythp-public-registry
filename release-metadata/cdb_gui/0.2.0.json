@@ -1,0 +1,26 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "cdb@0.1.0",
+    "gui@0.2.0"
+  ],
+  "license": "MIT",
+  "name": "cdb_gui",
+  "noticeComponents": [
+    {
+      "id": "cdb_gui@0.2.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.licenses.json",
+  "noticesBlake2b256": "55b83906c5ef0ce97a40c97d4765a677c9c890b492f3b5039adbc0b8caa31f4c",
+  "noticesSha256": "be56e12595ed39d17a36d8944cca48e167ef97b1ab79df4d0fb2c8abff14b625",
+  "repository": "https://github.com/mali5820k/clyth-cdb-gui",
+  "repositoryName": "clyth-cdb-gui",
+  "scope": "GUI debugger client using the separate window presenter.",
+  "source": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.zip",
+  "sourceBlake2b256": "2359ab8cd66e195e63c3b905d3b55b049bdfb2863f18a2acbd38d6d33df713f2",
+  "sourceSha256": "8ac27bdf16a427f56981ce632b0519dbbee543025add1c99c89464781e212991",
+  "status": "experimental",
+  "version": "0.2.0"
+}

@@ -1,0 +1,511 @@
+{
+  "githubOwner": "mali5820k",
+  "packages": [
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "aesgcm",
+      "noticeComponents": [
+        {
+          "id": "aesgcm@0.1.0",
+          "spdx": "MIT"
+        },
+        {
+          "id": "bearssl-ct-aes-sbox",
+          "spdx": "MIT"
+        },
+        {
+          "id": "cifra-gf128",
+          "spdx": "CC0-1.0"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.licenses.json",
+      "noticesBlake2b256": "be90eb10733ad5728ffc182f8449747224236b729f01469285134dc589434743",
+      "noticesSha256": "81631c519983917eb83406488fa2e31c143b5cf7cbacee29c6215c7b7d1ff4d3",
+      "repository": "https://github.com/mali5820k/clyth-aesgcm",
+      "repositoryName": "clyth-aesgcm",
+      "scope": "Native AES-128-GCM; the candidate remains under security review.",
+      "source": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.zip",
+      "sourceBlake2b256": "dc3089c5b9e9926531af933642c8f778383030921f39f636af36869460141a1e",
+      "sourceSha256": "78405231c24a5a0c739443e1212350ec09ec642ce70ee66dc664f11d432fc768",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "cdb",
+      "noticeComponents": [
+        {
+          "id": "cdb@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.licenses.json",
+      "noticesBlake2b256": "8222fafc646459bf18f7573dd709174270ecb6c95f475acb28b9dee966a0fc48",
+      "noticesSha256": "e5ebf13fd431cc2fabdd079e7c7748e7688c902492101fa4ccff253a4534cbbb",
+      "repository": "https://github.com/mali5820k/clyth-cdb",
+      "repositoryName": "clyth-cdb",
+      "scope": "Trace debugger engine and source-debugger helpers.",
+      "source": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.zip",
+      "sourceBlake2b256": "45b23dd29e5ad6d90631e801401924f1b3d8246667b97133aaa69f7301533132",
+      "sourceSha256": "1647bc7d3aefce7febcfde96393c9d8bad452e0e2651f9ae9838faaae49996b6",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "cdb@0.1.0"
+      ],
+      "license": "MIT",
+      "name": "cdb_cli",
+      "noticeComponents": [
+        {
+          "id": "cdb_cli@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-cdb-cli/releases/download/v0.1.0/cdb_cli-0.1.0.licenses.json",
+      "noticesBlake2b256": "48e039d4a5a7a7074ba46a2bbb9f917f994d0cc6eb48111112e43614817b07dc",
+      "noticesSha256": "8e0a8d021b319467d36ad12cb4ef0c7c8ae5eb22e1425314e98ed9a382702445",
+      "repository": "https://github.com/mali5820k/clyth-cdb-cli",
+      "repositoryName": "clyth-cdb-cli",
+      "scope": "Command-line client of the cdb engine.",
+      "source": "https://github.com/mali5820k/clyth-cdb-cli/releases/download/v0.1.0/cdb_cli-0.1.0.zip",
+      "sourceBlake2b256": "469e8fa959cc57fdae1e640292dfe7cd1e30fb1114602ee8523ab21c6c90dcb2",
+      "sourceSha256": "7a9eb1725e99afff669fd00a2855064893d0ea5f6b94f2e9d712b8c4d3b97917",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "cdb@0.1.0",
+        "sha256@0.1.0"
+      ],
+      "license": "MIT",
+      "name": "cdb_fingerprint",
+      "noticeComponents": [
+        {
+          "id": "cdb_fingerprint@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-cdb-fingerprint/releases/download/v0.1.0/cdb_fingerprint-0.1.0.licenses.json",
+      "noticesBlake2b256": "a11ff2e7f797ded89ce2a6246684dce274fee76743b5ec7784b0f1ddc6c06958",
+      "noticesSha256": "b5e4e9902ace4d50aa96ad26b8839b1828e9c5558133f4a155c23df81c25b24d",
+      "repository": "https://github.com/mali5820k/clyth-cdb-fingerprint",
+      "repositoryName": "clyth-cdb-fingerprint",
+      "scope": "Standalone debugger application using cdb and sha256.",
+      "source": "https://github.com/mali5820k/clyth-cdb-fingerprint/releases/download/v0.1.0/cdb_fingerprint-0.1.0.zip",
+      "sourceBlake2b256": "abe8a325dfde8076e576c40024531412d0e263a72c99c2293aabaae43957609e",
+      "sourceSha256": "f4e859820a0160d8b0583b5ba38618ba6b3e574e4f34d264f4dd73028619477e",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "cdb@0.1.0",
+        "gui@0.2.0"
+      ],
+      "license": "MIT",
+      "name": "cdb_gui",
+      "noticeComponents": [
+        {
+          "id": "cdb_gui@0.2.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.licenses.json",
+      "noticesBlake2b256": "55b83906c5ef0ce97a40c97d4765a677c9c890b492f3b5039adbc0b8caa31f4c",
+      "noticesSha256": "be56e12595ed39d17a36d8944cca48e167ef97b1ab79df4d0fb2c8abff14b625",
+      "repository": "https://github.com/mali5820k/clyth-cdb-gui",
+      "repositoryName": "clyth-cdb-gui",
+      "scope": "GUI debugger client using the separate window presenter.",
+      "source": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.zip",
+      "sourceBlake2b256": "2359ab8cd66e195e63c3b905d3b55b049bdfb2863f18a2acbd38d6d33df713f2",
+      "sourceSha256": "8ac27bdf16a427f56981ce632b0519dbbee543025add1c99c89464781e212991",
+      "status": "experimental",
+      "version": "0.2.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "digest",
+      "noticeComponents": [
+        {
+          "id": "digest@0.1.0",
+          "spdx": "MIT"
+        },
+        {
+          "id": "monocypher-blake2b",
+          "spdx": "BSD-2-Clause"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-digest/releases/download/v0.1.0/digest-0.1.0.licenses.json",
+      "noticesBlake2b256": "9381aeea5fc8f51255e8739af2cf7eb5acffd425da16a90612a15a93f80301b0",
+      "noticesSha256": "b25a1d10e5c4efa2ed79a4e09b5928f3c98f2da34b7b531f5f1823bd8c057f9e",
+      "repository": "https://github.com/mali5820k/clyth-digest",
+      "repositoryName": "clyth-digest",
+      "scope": "Unkeyed public-data BLAKE2b-256.",
+      "source": "https://github.com/mali5820k/clyth-digest/releases/download/v0.1.0/digest-0.1.0.zip",
+      "sourceBlake2b256": "4e5579cc20b667aed753e8921fd0cb4f08c9891cb9f70a18f8b0cfad7af89f33",
+      "sourceSha256": "4aa230f2f16feda88657e13a9c3e8ee3e834b695584ff94c10f6cd697fd16f8b",
+      "status": "qualified",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "gui",
+      "noticeComponents": [
+        {
+          "id": "gui@0.2.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.licenses.json",
+      "noticesBlake2b256": "a5029457fa7f7b8fb89d8450baef399f7a7391e237252ce5aaa5e5faf5d5dda1",
+      "noticesSha256": "077a99024ab6c7042c9005a632c67460f3d18a694cbba515476bd05a622a78e8",
+      "repository": "https://github.com/mali5820k/clyth-gui",
+      "repositoryName": "clyth-gui",
+      "scope": "GUI event and command module. The window presenter is a separate native tool.",
+      "source": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.zip",
+      "sourceBlake2b256": "548d09fb237328447492f947fb4e0eba21edb27b43c90d72ed9cf53285a69ada",
+      "sourceSha256": "a52190dbb59774cd28e79c833b07792d733629854c02aad38136e55303c925d9",
+      "status": "experimental",
+      "version": "0.2.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "h2wire",
+      "noticeComponents": [
+        {
+          "id": "h2o",
+          "spdx": "MIT"
+        },
+        {
+          "id": "h2wire@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-h2o/releases/download/v0.1.0/h2wire-0.1.0.licenses.json",
+      "noticesBlake2b256": "994b53c4306c254863a36424918ec43071f4971a20cbf5cf3578585687c70e7e",
+      "noticesSha256": "dbb72b4d9d5c81539422616e326e232e10293349513880684d051586f04b35c6",
+      "repository": "https://github.com/mali5820k/clyth-h2o",
+      "repositoryName": "clyth-h2o",
+      "scope": "SDK HTTP/2 protocol module.",
+      "source": "https://github.com/mali5820k/clyth-h2o/releases/download/v0.1.0/h2wire-0.1.0.zip",
+      "sourceBlake2b256": "575b998dc06621c7dcc6076426e902878f6f9cd7b7693913d4babb49429f2243",
+      "sourceSha256": "9cce0114367947c08defba275d6139667379b8cfca5fa229fba94e3a8d3bd5c4",
+      "status": "qualified",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "p256",
+      "noticeComponents": [
+        {
+          "id": "bearssl-i31-p256-ecdh",
+          "spdx": "MIT"
+        },
+        {
+          "id": "p256@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-p256/releases/download/v0.1.0/p256-0.1.0.licenses.json",
+      "noticesBlake2b256": "edb432840469b932764a01e17d753fcf6b33d44280fd8214f6120dc67275bb28",
+      "noticesSha256": "b1d0ea2e1c1e49bb45d95ff2b8fc2dd918289ce68eb29370df7492702000f206",
+      "repository": "https://github.com/mali5820k/clyth-p256",
+      "repositoryName": "clyth-p256",
+      "scope": "Native secp256r1 ECDH; the candidate remains under security review.",
+      "source": "https://github.com/mali5820k/clyth-p256/releases/download/v0.1.0/p256-0.1.0.zip",
+      "sourceBlake2b256": "4040d19776d031e9fcafdd0fdc8517500f7d1eab47332672fafec94f9ebd85f4",
+      "sourceSha256": "d4f5615fd3f91f6a7d1c39b2f418475e22d4fa7672d5ddfb9e4fbab8e7a05078",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "serial",
+      "noticeComponents": [
+        {
+          "id": "serial@0.1.2",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-serial/releases/download/v0.1.2/serial-0.1.2.licenses.json",
+      "noticesBlake2b256": "52e4a5e1b4c3d22e32e284804373e8749fc8c4a5f14eef3b153bfc7da5bdbef5",
+      "noticesSha256": "e3646c7f54ae228f3e3cb8130b5fcc0f3f2cc473b74ce68de2ef9892945f77c6",
+      "repository": "https://github.com/mali5820k/clyth-serial",
+      "repositoryName": "clyth-serial",
+      "scope": "Linux serial module and native helper sources.",
+      "source": "https://github.com/mali5820k/clyth-serial/releases/download/v0.1.2/serial-0.1.2.zip",
+      "sourceBlake2b256": "f35928ae56ad615de68b0e703f159b684df7c3d5f0cd80e2947e24be204e8f68",
+      "sourceSha256": "cc6e161fe877a9e6673c7f102785b23c4fbb5d6ba03306d9b315a984cba317fb",
+      "status": "experimental",
+      "version": "0.1.2"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "sha256",
+      "noticeComponents": [
+        {
+          "id": "mbedtls-sha256",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "id": "sha256@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.licenses.json",
+      "noticesBlake2b256": "f0458f8a4cf931c6669c1d30fa7f07bbb950e16a63516be3fc0225e015cc0021",
+      "noticesSha256": "e8638fe1a2ac7418b8f3b5e3886196a3bfd3d8757b75ec546bc16ea66b8701f1",
+      "repository": "https://github.com/mali5820k/clyth-sha256",
+      "repositoryName": "clyth-sha256",
+      "scope": "Public-data SHA-256.",
+      "source": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.zip",
+      "sourceBlake2b256": "fef5baf5fe5ee1cf47648f4223e388aa25b414c0e202c614e0b39c117aad5bbe",
+      "sourceSha256": "3018dfdfefb767ac1b4d31db72b67f4c4bc7a5ea7a2309dd9679d0a3a54ccdf2",
+      "status": "qualified",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "sha256@0.1.0",
+        "tlskeys@0.1.0",
+        "tlsrecords@0.2.0",
+        "x25519@0.1.0",
+        "x509@0.2.0"
+      ],
+      "license": "MIT",
+      "name": "tlsclient",
+      "noticeComponents": [
+        {
+          "id": "tlsclient@0.3.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-tlsclient/releases/download/v0.3.0/tlsclient-0.3.0.licenses.json",
+      "noticesBlake2b256": "81a065aec87d7ab76e1f232cb7009af46a7e3e15f907273e1b650fad86848b28",
+      "noticesSha256": "dceb0eb4155c9e11e201b7070c2bd2c02922e04e03ebc256561b14c8fd946cdc",
+      "repository": "https://github.com/mali5820k/clyth-tlsclient",
+      "repositoryName": "clyth-tlsclient",
+      "scope": "Native TLS 1.3 client with an explicitly selected trust anchor.",
+      "source": "https://github.com/mali5820k/clyth-tlsclient/releases/download/v0.3.0/tlsclient-0.3.0.zip",
+      "sourceBlake2b256": "8a67b27d1e9e1fae00fd4582df4bab51d0341e5ac96dda599d57a9d3160dd11a",
+      "sourceSha256": "2a81161485e4db8aaac05887a9a51febc89b565776cd43e2cc742d82f178469f",
+      "status": "experimental",
+      "version": "0.3.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "tlsclient@0.3.0"
+      ],
+      "license": "MIT",
+      "name": "tlsio",
+      "noticeComponents": [
+        {
+          "id": "tlsio@0.2.1",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.licenses.json",
+      "noticesBlake2b256": "72924088be8058dc4d7dbfc559ee8de762bb7ba1e5d36f00a230a45e8acae15a",
+      "noticesSha256": "18548b2787a9dae3fc0d812f79ff372713db7e99d7fb9d451c838e3020eaeb3c",
+      "repository": "https://github.com/mali5820k/clyth-tlsio",
+      "repositoryName": "clyth-tlsio",
+      "scope": "TLS client over caller-supplied stream or socket owners.",
+      "source": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.zip",
+      "sourceBlake2b256": "a3b8d37c99f57f58693d47173253a6316a0ca9433618ff3865a59a90e1dc5bfd",
+      "sourceSha256": "3de7c0103adc29526f2e706089f2d3e6ee42e3135bf4024eb38138a5b88b48c9",
+      "status": "experimental",
+      "version": "0.2.1"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "sha256@0.1.0"
+      ],
+      "license": "MIT",
+      "name": "tlskeys",
+      "noticeComponents": [
+        {
+          "id": "mbedtls-hkdf",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "id": "mbedtls-sha256",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "id": "tlskeys@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-tlskeys/releases/download/v0.1.0/tlskeys-0.1.0.licenses.json",
+      "noticesBlake2b256": "3e218a306cc0a3204e070a73aaa951c7d256445910b322817be1de6e7cc5aea2",
+      "noticesSha256": "9bb415018bcf2f9e9449ed4c48950f74c3fc400586792f6e378a9c4f0faa1da7",
+      "repository": "https://github.com/mali5820k/clyth-tlskeys",
+      "repositoryName": "clyth-tlskeys",
+      "scope": "TLS 1.3 HKDF-SHA256 key derivation.",
+      "source": "https://github.com/mali5820k/clyth-tlskeys/releases/download/v0.1.0/tlskeys-0.1.0.zip",
+      "sourceBlake2b256": "b34801c4569d1c79e6c11b0ef2044f9d88b5f7b84b0a7a1943382344bd5c490c",
+      "sourceSha256": "c89122137c1de17f7b1defeb58f2c0fd6055f0a3cac791ac9a35725b89b3cf4e",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "tlsrecords",
+      "noticeComponents": [
+        {
+          "id": "monocypher-ietf-aead",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "id": "tlsrecords@0.2.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-tlsrecords/releases/download/v0.2.0/tlsrecords-0.2.0.licenses.json",
+      "noticesBlake2b256": "fed40ee8b1b2ee0fe360d01f4f046c7fee3c3da9ecfa6cd29fd326b9bff67b58",
+      "noticesSha256": "55323fef1cec468cdaa1c5c289e06c0af5f096837d12bd636dd074ca527fccd4",
+      "repository": "https://github.com/mali5820k/clyth-tlsrecords",
+      "repositoryName": "clyth-tlsrecords",
+      "scope": "ChaCha20-Poly1305 TLS 1.3 record protection.",
+      "source": "https://github.com/mali5820k/clyth-tlsrecords/releases/download/v0.2.0/tlsrecords-0.2.0.zip",
+      "sourceBlake2b256": "3a1c4f6fd6650cb86867329db39e859034857f79ee55b601c64567f4cb3250a6",
+      "sourceSha256": "8938ff3a6877c7727b96babb54559c9ffd67001403475d8ac96961a04f34cdec",
+      "status": "experimental",
+      "version": "0.2.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "tlsclient@0.3.0"
+      ],
+      "license": "MIT",
+      "name": "tlsserver",
+      "noticeComponents": [
+        {
+          "id": "tlsserver@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-tlsserver/releases/download/v0.1.0/tlsserver-0.1.0.licenses.json",
+      "noticesBlake2b256": "a4c3f25bd9c9c636bbabeba1ca04dce1984ccb5375df7a3e8a0ddfe7acbc5572",
+      "noticesSha256": "f75378c5b426df823c1141a76a60dced5f3c34e5439e746b0096d63cf104d26d",
+      "repository": "https://github.com/mali5820k/clyth-tlsserver",
+      "repositoryName": "clyth-tlsserver",
+      "scope": "Native TLS 1.3 server with a separate RSA-PSS signing helper.",
+      "source": "https://github.com/mali5820k/clyth-tlsserver/releases/download/v0.1.0/tlsserver-0.1.0.zip",
+      "sourceBlake2b256": "07f48d12fdd78f3d39157fd2a87851c576290be9666af118693ed5a340431b00",
+      "sourceSha256": "5f8735a390553fe856bfc72800a5d515304373c1369f31d461deb4e4b8c4c862",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "h2wire@0.1.0"
+      ],
+      "license": "MIT",
+      "name": "web",
+      "noticeComponents": [
+        {
+          "id": "web@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.licenses.json",
+      "noticesBlake2b256": "f13592a31f3ceeb8666e78ba987c5451baa7ec667ca70dafabae817beec06cb6",
+      "noticesSha256": "403a646638acfbfa4b1b7c6b22c902d87941c1eca98b229c4eb686881abe52e8",
+      "repository": "https://github.com/mali5820k/clyth-http",
+      "repositoryName": "clyth-http",
+      "scope": "Linux HTTP/1.1 and HTTP/2 application framework.",
+      "source": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.zip",
+      "sourceBlake2b256": "649584068f6d94310e94bf7675c77ebc8f816125bd8a75e52248c0f3e9b850fc",
+      "sourceSha256": "692311fe3d117aff39eb4c9461d25c94d323bee1bc56f983a098bf45ec3161cf",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [],
+      "license": "MIT",
+      "name": "x25519",
+      "noticeComponents": [
+        {
+          "id": "monocypher-x25519",
+          "spdx": "BSD-2-Clause"
+        },
+        {
+          "id": "x25519@0.1.0",
+          "spdx": "MIT"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.licenses.json",
+      "noticesBlake2b256": "ba5a64761ac1eb228f6e8e2fb636e9343ccb2a5f40a29caba1dc7215f32aa3b6",
+      "noticesSha256": "e58b1b4b54cfc2349fe2f4dff12aa2b232e68c51a4926505dd628e0075ab48cf",
+      "repository": "https://github.com/mali5820k/clyth-x25519",
+      "repositoryName": "clyth-x25519",
+      "scope": "X25519 key agreement.",
+      "source": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.zip",
+      "sourceBlake2b256": "1a6f18d955edfe1c3b3bc25c104b0ba51c1b2b6ad91ac9c2d1f3cc646c258357",
+      "sourceSha256": "8df87c8abdece387be170c78938ad295ff42690d83920564094757d402e25025",
+      "status": "experimental",
+      "version": "0.1.0"
+    },
+    {
+      "compiler": "1.0.0",
+      "dependencies": [
+        "sha256@0.1.0"
+      ],
+      "license": "MIT AND Apache-2.0",
+      "name": "x509",
+      "noticeComponents": [
+        {
+          "id": "mbedtls-x509-profile",
+          "spdx": "Apache-2.0"
+        },
+        {
+          "id": "x509@0.2.0",
+          "spdx": "MIT AND Apache-2.0"
+        }
+      ],
+      "notices": "https://github.com/mali5820k/clyth-x509/releases/download/v0.2.0/x509-0.2.0.licenses.json",
+      "noticesBlake2b256": "1d9665ef63ef91ec7efd523787fb3b05188404587d350ba424fdae6c20e8d5db",
+      "noticesSha256": "b0db2380212b5c96774590822a96ab28ac6f767264ed107bccb1ca3801fc0f4f",
+      "repository": "https://github.com/mali5820k/clyth-x509",
+      "repositoryName": "clyth-x509",
+      "scope": "Restricted RSA/SHA-256 certificate verification profile.",
+      "source": "https://github.com/mali5820k/clyth-x509/releases/download/v0.2.0/x509-0.2.0.zip",
+      "sourceBlake2b256": "5811373d9947aa00d09c5fbda8cfa89de1f8970ee103d28f29f9bd1251ba7d85",
+      "sourceSha256": "44ea37a52e69881a26a5b9ec374e8f8db1aa4db127fcbba67b4821553ad6f639",
+      "status": "experimental",
+      "version": "0.2.0"
+    }
+  ],
+  "schemaVersion": 1
+}

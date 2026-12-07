@@ -1,0 +1,25 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "cdb@0.1.0"
+  ],
+  "license": "MIT",
+  "name": "cdb_cli",
+  "noticeComponents": [
+    {
+      "id": "cdb_cli@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-cdb-cli/releases/download/v0.1.0/cdb_cli-0.1.0.licenses.json",
+  "noticesBlake2b256": "48e039d4a5a7a7074ba46a2bbb9f917f994d0cc6eb48111112e43614817b07dc",
+  "noticesSha256": "8e0a8d021b319467d36ad12cb4ef0c7c8ae5eb22e1425314e98ed9a382702445",
+  "repository": "https://github.com/mali5820k/clyth-cdb-cli",
+  "repositoryName": "clyth-cdb-cli",
+  "scope": "Command-line client of the cdb engine.",
+  "source": "https://github.com/mali5820k/clyth-cdb-cli/releases/download/v0.1.0/cdb_cli-0.1.0.zip",
+  "sourceBlake2b256": "469e8fa959cc57fdae1e640292dfe7cd1e30fb1114602ee8523ab21c6c90dcb2",
+  "sourceSha256": "7a9eb1725e99afff669fd00a2855064893d0ea5f6b94f2e9d712b8c4d3b97917",
+  "status": "experimental",
+  "version": "0.1.0"
+}

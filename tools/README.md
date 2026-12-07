@@ -1,0 +1,3 @@
+# Release tools
+
+`verify-registry.py` is standalone. The included `stage-official-packages.py` is a replacement for the same-named script in the Cobralyth checkout, not a standalone tool. Copy it to `scripts/stage-official-packages.py` there. Run the original staging workflow with the final sealed offline ecosystem archive, installed clythp, and `--owner mali5820k`, using a fresh output directory. The replacement changes only the central repository name and configuration URL. It still uses the original package registry and build scripts. Review the generated index and merge the final verified metadata, including pending packages and supplemental releases.

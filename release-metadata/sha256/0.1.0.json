@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "sha256",
+  "noticeComponents": [
+    {
+      "id": "mbedtls-sha256",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "sha256@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.licenses.json",
+  "noticesBlake2b256": "f0458f8a4cf931c6669c1d30fa7f07bbb950e16a63516be3fc0225e015cc0021",
+  "noticesSha256": "e8638fe1a2ac7418b8f3b5e3886196a3bfd3d8757b75ec546bc16ea66b8701f1",
+  "repository": "https://github.com/mali5820k/clyth-sha256",
+  "repositoryName": "clyth-sha256",
+  "scope": "Public-data SHA-256.",
+  "source": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.zip",
+  "sourceBlake2b256": "fef5baf5fe5ee1cf47648f4223e388aa25b414c0e202c614e0b39c117aad5bbe",
+  "sourceSha256": "3018dfdfefb767ac1b4d31db72b67f4c4bc7a5ea7a2309dd9679d0a3a54ccdf2",
+  "status": "qualified",
+  "version": "0.1.0"
+}

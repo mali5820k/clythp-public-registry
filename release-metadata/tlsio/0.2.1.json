@@ -1,0 +1,25 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "tlsclient@0.3.0"
+  ],
+  "license": "MIT",
+  "name": "tlsio",
+  "noticeComponents": [
+    {
+      "id": "tlsio@0.2.1",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.licenses.json",
+  "noticesBlake2b256": "72924088be8058dc4d7dbfc559ee8de762bb7ba1e5d36f00a230a45e8acae15a",
+  "noticesSha256": "18548b2787a9dae3fc0d812f79ff372713db7e99d7fb9d451c838e3020eaeb3c",
+  "repository": "https://github.com/mali5820k/clyth-tlsio",
+  "repositoryName": "clyth-tlsio",
+  "scope": "TLS client over caller-supplied stream or socket owners.",
+  "source": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.zip",
+  "sourceBlake2b256": "a3b8d37c99f57f58693d47173253a6316a0ca9433618ff3865a59a90e1dc5bfd",
+  "sourceSha256": "3de7c0103adc29526f2e706089f2d3e6ee42e3135bf4024eb38138a5b88b48c9",
+  "status": "experimental",
+  "version": "0.2.1"
+}

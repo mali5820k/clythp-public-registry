@@ -1,0 +1,23 @@
+[
+  {
+    "name": "graphics",
+    "version": "0.1.0",
+    "repository": "https://github.com/mali5820k/clyth-graphics",
+    "status": "experimental",
+    "scope": "Raylib/raygui source integration and Linux x86-64 musl presenter rebuild kit.",
+    "reason": "Requires sealed renderer-derived source and notice assets"
+  },
+  {
+    "name": "raycore",
+    "version": "0.1.0",
+    "repository": "https://github.com/mali5820k/clyth-raycore",
+    "status": "qualified",
+    "scope": "Portable native Clyth logical-pixel geometry, RGBA raster, bitmap text and explicit-state controls derived from raylib 5.5 and raygui 4.0.",
+    "reason": "No sealed matching source and notice SHA-256 pins",
+    "computed": {
+      "sourceSha256": "851281a9e564e459bc249c1de4ee8297a8e95df9450813afbc8224424e18f6d6",
+      "noticesSha256": "64a7a89c81aafa3c12cf49e1ecf19656964f2155c6502abadafb0f5ecf86b2bd"
+    },
+    "expected": null
+  }
+]

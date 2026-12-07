@@ -1,0 +1,27 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "x25519",
+  "noticeComponents": [
+    {
+      "id": "monocypher-x25519",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "x25519@0.1.0",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.licenses.json",
+  "noticesBlake2b256": "ba5a64761ac1eb228f6e8e2fb636e9343ccb2a5f40a29caba1dc7215f32aa3b6",
+  "noticesSha256": "e58b1b4b54cfc2349fe2f4dff12aa2b232e68c51a4926505dd628e0075ab48cf",
+  "repository": "https://github.com/mali5820k/clyth-x25519",
+  "repositoryName": "clyth-x25519",
+  "scope": "X25519 key agreement.",
+  "source": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.zip",
+  "sourceBlake2b256": "1a6f18d955edfe1c3b3bc25c104b0ba51c1b2b6ad91ac9c2d1f3cc646c258357",
+  "sourceSha256": "8df87c8abdece387be170c78938ad295ff42690d83920564094757d402e25025",
+  "status": "experimental",
+  "version": "0.1.0"
+}

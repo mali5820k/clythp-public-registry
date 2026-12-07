@@ -1,0 +1,31 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "name": "aesgcm",
+  "noticeComponents": [
+    {
+      "id": "aesgcm@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "bearssl-ct-aes-sbox",
+      "spdx": "MIT"
+    },
+    {
+      "id": "cifra-gf128",
+      "spdx": "CC0-1.0"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.licenses.json",
+  "noticesBlake2b256": "be90eb10733ad5728ffc182f8449747224236b729f01469285134dc589434743",
+  "noticesSha256": "81631c519983917eb83406488fa2e31c143b5cf7cbacee29c6215c7b7d1ff4d3",
+  "repository": "https://github.com/mali5820k/clyth-aesgcm",
+  "repositoryName": "clyth-aesgcm",
+  "scope": "Native AES-128-GCM; the candidate remains under security review.",
+  "source": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.zip",
+  "sourceBlake2b256": "dc3089c5b9e9926531af933642c8f778383030921f39f636af36869460141a1e",
+  "sourceSha256": "78405231c24a5a0c739443e1212350ec09ec642ce70ee66dc664f11d432fc768",
+  "status": "experimental",
+  "version": "0.1.0"
+}

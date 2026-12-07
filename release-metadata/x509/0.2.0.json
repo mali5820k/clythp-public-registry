@@ -1,0 +1,29 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "sha256@0.1.0"
+  ],
+  "license": "MIT AND Apache-2.0",
+  "name": "x509",
+  "noticeComponents": [
+    {
+      "id": "mbedtls-x509-profile",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "x509@0.2.0",
+      "spdx": "MIT AND Apache-2.0"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-x509/releases/download/v0.2.0/x509-0.2.0.licenses.json",
+  "noticesBlake2b256": "1d9665ef63ef91ec7efd523787fb3b05188404587d350ba424fdae6c20e8d5db",
+  "noticesSha256": "b0db2380212b5c96774590822a96ab28ac6f767264ed107bccb1ca3801fc0f4f",
+  "repository": "https://github.com/mali5820k/clyth-x509",
+  "repositoryName": "clyth-x509",
+  "scope": "Restricted RSA/SHA-256 certificate verification profile.",
+  "source": "https://github.com/mali5820k/clyth-x509/releases/download/v0.2.0/x509-0.2.0.zip",
+  "sourceBlake2b256": "5811373d9947aa00d09c5fbda8cfa89de1f8970ee103d28f29f9bd1251ba7d85",
+  "sourceSha256": "44ea37a52e69881a26a5b9ec374e8f8db1aa4db127fcbba67b4821553ad6f639",
+  "status": "experimental",
+  "version": "0.2.0"
+}
