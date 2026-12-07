@@ -1,0 +1,7 @@
+
+# Release downloads, local builds and dependency installations.
+/artifacts/
+/.build/
+/.clythp/
+__pycache__/
+*.pyc

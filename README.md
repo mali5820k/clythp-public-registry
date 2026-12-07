@@ -47,6 +47,17 @@ The catalog contains 22 source releases for 21 package IDs. Existing locks for a
 
 The qualified label refers to the scope shown for that release. Review each experimental package's limitations, particularly the application-facing cryptographic and TLS profiles. The SDK retains its established TLS transport. Independently maintained native supplements and their exact checksums are listed alongside the source packages in the index.
 
+## Native companion downloads
+
+These Linux x86-64 musl archives are registered under `supplementalArtifacts`. Download the named release asset and verify its SHA-256 against the index. The `clythp search`, `lock` and `install` commands operate on source packages.
+
+| Repository | Version | Release asset |
+|---|---|---|
+| `clyth-native-service-tools` | 0.1.0 | [clyth-native-service-tools-0.1.0-x86_64-linux-musl.tar.gz](https://github.com/mali5820k/clyth-native-service-tools/releases/download/v0.1.0/clyth-native-service-tools-0.1.0-x86_64-linux-musl.tar.gz) |
+| `clyth-native-tls-preview` | 0.3.0 | [clyth-native-tls-experimental-0.3.0-x86_64-linux-musl.tar.gz](https://github.com/mali5820k/clyth-native-tls-preview/releases/download/v0.3.0/clyth-native-tls-experimental-0.3.0-x86_64-linux-musl.tar.gz) |
+| `clyth-native-tls-preview` | 0.4.0 | [clyth-native-tls-experimental-0.4.0-x86_64-linux-musl.tar.gz](https://github.com/mali5820k/clyth-native-tls-preview/releases/download/v0.4.0/clyth-native-tls-experimental-0.4.0-x86_64-linux-musl.tar.gz) |
+| `clyth-graphics` | 0.1.0 | [clyth-cdb-renderer-1.0.0-4-x86_64-linux-musl.tar.gz](https://github.com/mali5820k/clyth-graphics/releases/download/v0.1.0/clyth-cdb-renderer-1.0.0-4-x86_64-linux-musl.tar.gz) |
+
 ## Register and maintain releases
 
 The [maintainer guide](REGISTRY.md) documents the reviewed pull request workflow, package asset verification, local staging and reproducibility. The [release tools](tools/README.md) work with independently checked-out package repositories. The names retained from the preliminary registry keep their original versions for initial publication. Preliminary checksums are superseded by the generated records for the final source and notices. The Git history preserves earlier proposals. Published bytes at a released tag are immutable.
