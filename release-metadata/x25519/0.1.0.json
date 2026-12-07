@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "f63fc36d71dc12fe1cc9cf8b8880bf166ef6d8aded07f86286f0914238a22635",
   "name": "x25519",
   "noticeComponents": [
     {
@@ -14,14 +15,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.licenses.json",
-  "noticesBlake2b256": "ba5a64761ac1eb228f6e8e2fb636e9343ccb2a5f40a29caba1dc7215f32aa3b6",
-  "noticesSha256": "e58b1b4b54cfc2349fe2f4dff12aa2b232e68c51a4926505dd628e0075ab48cf",
+  "noticesBlake2b256": "eebfeae664930f5e7c289fd9eade8531421b691d0cf7215a0d82e9487b1dc319",
+  "noticesSha256": "c08f451bb3937e9d602ef829c8fb329284a4c7e96a839ffc1c6adf8a95bc9242",
+  "portableLock": "locks/x25519@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-x25519",
   "repositoryName": "clyth-x25519",
   "scope": "X25519 key agreement.",
   "source": "https://github.com/mali5820k/clyth-x25519/releases/download/v0.1.0/x25519-0.1.0.zip",
-  "sourceBlake2b256": "1a6f18d955edfe1c3b3bc25c104b0ba51c1b2b6ad91ac9c2d1f3cc646c258357",
-  "sourceSha256": "8df87c8abdece387be170c78938ad295ff42690d83920564094757d402e25025",
+  "sourceBlake2b256": "be163af5889f93df09392857bca7482d5af3d31b3409bd57409e1baea203f5f8",
+  "sourceSha256": "7af653ee8658d9ddfdaee2c02375bc99a7675b93d42ef8323f3b597c5ca2a09f",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/x25519",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

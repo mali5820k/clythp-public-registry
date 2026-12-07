@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "9b88cca561f06f156202c7338296308c33740663b3064006335f0af95e22de96",
   "name": "cdb",
   "noticeComponents": [
     {
@@ -10,14 +11,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.licenses.json",
-  "noticesBlake2b256": "8222fafc646459bf18f7573dd709174270ecb6c95f475acb28b9dee966a0fc48",
-  "noticesSha256": "e5ebf13fd431cc2fabdd079e7c7748e7688c902492101fa4ccff253a4534cbbb",
+  "noticesBlake2b256": "fe5058ad46b3eb3e9e63289536c3a272532bc5af1bfc18630561bfb00c508402",
+  "noticesSha256": "36407df6772145bf4a3daff2cdc51cf47aa51a689a9031eec4797894d6aa8506",
+  "portableLock": "locks/cdb@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-cdb",
   "repositoryName": "clyth-cdb",
   "scope": "Trace debugger engine and source-debugger helpers.",
   "source": "https://github.com/mali5820k/clyth-cdb/releases/download/v0.1.0/cdb-0.1.0.zip",
-  "sourceBlake2b256": "45b23dd29e5ad6d90631e801401924f1b3d8246667b97133aaa69f7301533132",
-  "sourceSha256": "1647bc7d3aefce7febcfde96393c9d8bad452e0e2651f9ae9838faaae49996b6",
+  "sourceBlake2b256": "f3c4c140052031067a619f2e4aefb0823e9030980b641c595d83782d39a4fafd",
+  "sourceSha256": "ae10e2d5219769927124c90b313b2639f1ed7ef1c6d3322d8341bf917ee65cf4",
   "status": "experimental",
+  "upstreamSourceDirectory": "ecosystem/cdb",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

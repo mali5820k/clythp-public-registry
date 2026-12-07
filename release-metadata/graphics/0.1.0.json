@@ -1,0 +1,93 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "gui@0.2.0"
+  ],
+  "license": "MIT",
+  "lockSha256": "7123cca2767f6322bf60ec12d15fdee7eaaa5e84a1e3d41c1cf31fb7e5739800",
+  "name": "graphics",
+  "noticeComponents": [
+    {
+      "id": "graphics@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "gui-glad",
+      "spdx": "MIT AND Apache-2.0"
+    },
+    {
+      "id": "gui-inter-fonts",
+      "spdx": "OFL-1.1"
+    },
+    {
+      "id": "gui-liberation-mono",
+      "spdx": "OFL-1.1"
+    },
+    {
+      "id": "gui-msf-gif",
+      "spdx": "MIT OR Unlicense"
+    },
+    {
+      "id": "gui-qoi",
+      "spdx": "MIT"
+    },
+    {
+      "id": "gui-rl-gputex",
+      "spdx": "Zlib"
+    },
+    {
+      "id": "gui-rprand",
+      "spdx": "Zlib AND CC0-1.0"
+    },
+    {
+      "id": "gui-sdefl",
+      "spdx": "MIT OR Unlicense"
+    },
+    {
+      "id": "gui-sdl2",
+      "spdx": "Zlib"
+    },
+    {
+      "id": "gui-stb",
+      "spdx": "MIT OR Unlicense"
+    },
+    {
+      "id": "gui@0.2.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "mimalloc",
+      "spdx": "MIT"
+    },
+    {
+      "id": "musl",
+      "spdx": "LicenseRef-musl-distribution"
+    },
+    {
+      "id": "raygui",
+      "spdx": "Zlib"
+    },
+    {
+      "id": "raylib",
+      "spdx": "Zlib"
+    },
+    {
+      "id": "zig",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-graphics/releases/download/v0.1.0/graphics-0.1.0.licenses.json",
+  "noticesBlake2b256": "b278ab6915f24c14b2727adc680b2b142a2e44833aa348b7fb0aafebbac9d30a",
+  "noticesSha256": "b553cfa61b41f6ea1b1bd87c29fd35eb3bef60900d763cc5855f0eac65fbb543",
+  "portableLock": "locks/graphics@0.1.0.lock",
+  "repository": "https://github.com/mali5820k/clyth-graphics",
+  "repositoryName": "clyth-graphics",
+  "scope": "Raylib/raygui source integration and Linux x86-64 musl presenter rebuild kit.",
+  "source": "https://github.com/mali5820k/clyth-graphics/releases/download/v0.1.0/graphics-0.1.0.zip",
+  "sourceBlake2b256": "92783a876862e8166081b96e55b20e2675f1e7133ff7df7c4b3d657cbb6f033d",
+  "sourceSha256": "8cd2d478087f0d82aab7095cf1c3f29533391d93fdbdfa8b8aa79c8f517adba1",
+  "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/graphics",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
+  "version": "0.1.0"
+}

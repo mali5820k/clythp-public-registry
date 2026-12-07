@@ -3,23 +3,95 @@
   "dependencies": [
     "tlsclient@0.3.0"
   ],
+  "externalBuildDependencies": [
+    {
+      "component": "openssl",
+      "redistributionNotices": [
+        "tls-signer.licenses.json",
+        "notices/openssl-original-notices.tar.gz"
+      ],
+      "source": "third-party/h2o-bench/openssl-3.5.9.tar.gz",
+      "sourceSha256": "796831ec533bf41998eaaee9d632d921b8a69f57394fa4086ff01a941113d26d",
+      "spdx": "Apache-2.0",
+      "target": "tls-signer",
+      "upstream": "https://github.com/openssl/openssl/tree/openssl-3.5.9",
+      "version": "3.5.9"
+    }
+  ],
   "license": "MIT",
+  "lockSha256": "3b449b8e8aebf529aeede840d6f7819476a281a58d851e89d22b5198067541cf",
   "name": "tlsserver",
   "noticeComponents": [
     {
+      "id": "mbedtls-hkdf",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-sha256",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-x509-profile",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "monocypher-ietf-aead",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "monocypher-x25519",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "openssl",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "sha256@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlsclient@0.3.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlskeys@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlsrecords@0.2.0",
+      "spdx": "MIT"
+    },
+    {
       "id": "tlsserver@0.1.0",
       "spdx": "MIT"
+    },
+    {
+      "id": "x25519@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "x509@0.2.0",
+      "spdx": "MIT AND Apache-2.0"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-tlsserver/releases/download/v0.1.0/tlsserver-0.1.0.licenses.json",
-  "noticesBlake2b256": "a4c3f25bd9c9c636bbabeba1ca04dce1984ccb5375df7a3e8a0ddfe7acbc5572",
-  "noticesSha256": "f75378c5b426df823c1141a76a60dced5f3c34e5439e746b0096d63cf104d26d",
+  "noticesBlake2b256": "c55068e1d922d2b541d013a901b0aad25a4366854a8404e83f3ba7426e423ed4",
+  "noticesSha256": "98cd2c0e3c8f7d0e391eddb51eea533e0a855ab5b4f73ab5ecd2973b3b9173f0",
+  "optionalExampleDependencies": {
+    "examples/https.clyth": [
+      "web@0.1.0"
+    ]
+  },
+  "portableLock": "locks/tlsserver@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-tlsserver",
   "repositoryName": "clyth-tlsserver",
   "scope": "Native TLS 1.3 server with a separate RSA-PSS signing helper.",
   "source": "https://github.com/mali5820k/clyth-tlsserver/releases/download/v0.1.0/tlsserver-0.1.0.zip",
-  "sourceBlake2b256": "07f48d12fdd78f3d39157fd2a87851c576290be9666af118693ed5a340431b00",
-  "sourceSha256": "5f8735a390553fe856bfc72800a5d515304373c1369f31d461deb4e4b8c4c862",
+  "sourceBlake2b256": "8193b22e851dd919d0fdddcf30a7dd2819a122fa897c2694e1a59f270866c74f",
+  "sourceSha256": "c4d58c818ab67cd34e02d5b4e87949d2758f950763d6ad2b785f20f73b3b7af9",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/tlsserver",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

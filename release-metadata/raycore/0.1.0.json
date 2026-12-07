@@ -1,0 +1,35 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [],
+  "license": "MIT",
+  "lockSha256": "2cb34979d7b50c56cb16e3a8540e7ce9ea27dfd967f7f5ae7583cfe0844acda0",
+  "name": "raycore",
+  "noticeComponents": [
+    {
+      "id": "raycore@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "raygui",
+      "spdx": "Zlib"
+    },
+    {
+      "id": "raylib",
+      "spdx": "Zlib"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-raycore/releases/download/v0.1.0/raycore-0.1.0.licenses.json",
+  "noticesBlake2b256": "4ced3c4927753d1aa4a29a4e3890fbb3205dcc0938eba02bfcf504fcd2ca0f46",
+  "noticesSha256": "4f113d71fa006a3119b8db34eed4f7b2f7e4385df06ab3d82aabe25837cd3258",
+  "portableLock": "locks/raycore@0.1.0.lock",
+  "repository": "https://github.com/mali5820k/clyth-raycore",
+  "repositoryName": "clyth-raycore",
+  "scope": "Portable native Clyth logical-pixel geometry, RGBA raster, bitmap text and explicit-state controls derived from raylib 5.5 and raygui 4.0.",
+  "source": "https://github.com/mali5820k/clyth-raycore/releases/download/v0.1.0/raycore-0.1.0.zip",
+  "sourceBlake2b256": "54cc3b631f806c9fd3eb80315283cd2e9fed8af58dff9999c88ac352ad871321",
+  "sourceSha256": "3f698d493e23b0bcc9d837b56f4d77bf433ddc5560ac2acde07e1b4939d689d2",
+  "status": "qualified",
+  "upstreamSourceDirectory": "packages/incubator/raycore",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
+  "version": "0.1.0"
+}

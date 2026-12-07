@@ -4,22 +4,39 @@
     "h2wire@0.1.0"
   ],
   "license": "MIT",
+  "lockSha256": "9b75ac46f008c46cae7f35db2a72565284c580251477965ab933b1fa24b06370",
   "name": "web",
   "noticeComponents": [
+    {
+      "id": "h2o",
+      "spdx": "MIT"
+    },
+    {
+      "id": "h2wire@0.1.0",
+      "spdx": "MIT"
+    },
     {
       "id": "web@0.1.0",
       "spdx": "MIT"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.licenses.json",
-  "noticesBlake2b256": "f13592a31f3ceeb8666e78ba987c5451baa7ec667ca70dafabae817beec06cb6",
-  "noticesSha256": "403a646638acfbfa4b1b7c6b22c902d87941c1eca98b229c4eb686881abe52e8",
+  "noticesBlake2b256": "39a758b8ae4c5408f07396e85a6fec31847fb58d13831b6915dfe9e2366c3307",
+  "noticesSha256": "4151a7998f1529b706b382ee572868a453e32a51725ba65ea42637b70c19c36a",
+  "optionalExampleDependencies": {
+    "examples/feed.clyth": [
+      "tlsclient@0.3.0"
+    ]
+  },
+  "portableLock": "locks/web@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-http",
   "repositoryName": "clyth-http",
   "scope": "Linux HTTP/1.1 and HTTP/2 application framework.",
   "source": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.0/web-0.1.0.zip",
-  "sourceBlake2b256": "649584068f6d94310e94bf7675c77ebc8f816125bd8a75e52248c0f3e9b850fc",
-  "sourceSha256": "692311fe3d117aff39eb4c9461d25c94d323bee1bc56f983a098bf45ec3161cf",
+  "sourceBlake2b256": "d88648a88aeb4413bc4aade1633675b4a0af11a3fd8249fd34522d0c4003be34",
+  "sourceSha256": "49ccc40b3cbe92c5349cf4c825b2ecd1da56a4dec889b088a10753bac1331d0c",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/http",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

@@ -1,0 +1,42 @@
+{
+  "compiler": "1.0.0",
+  "dependencies": [
+    "h2wire@0.1.0"
+  ],
+  "license": "MIT",
+  "lockSha256": "a52b9f6b95f042833dcf90bd1d5c92185b251ebc978122d4b6e15d773dd0e609",
+  "name": "web",
+  "noticeComponents": [
+    {
+      "id": "h2o",
+      "spdx": "MIT"
+    },
+    {
+      "id": "h2wire@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "web@0.1.1",
+      "spdx": "MIT"
+    }
+  ],
+  "notices": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.1/web-0.1.1.licenses.json",
+  "noticesBlake2b256": "74edb77bc0321f9b36762843acaa7fdf47e4483d54f5f452780f960d0850a62b",
+  "noticesSha256": "235f4aa29eeaa69d51b70717459649a7dee995e0aa8d8ddaf34817727311cc93",
+  "optionalExampleDependencies": {
+    "examples/feed.clyth": [
+      "tlsclient@0.3.0"
+    ]
+  },
+  "portableLock": "locks/web@0.1.1.lock",
+  "repository": "https://github.com/mali5820k/clyth-http",
+  "repositoryName": "clyth-http",
+  "scope": "Persistent HTTP/1.1 and prior-knowledge HTTP/2 application framework for Linux.",
+  "source": "https://github.com/mali5820k/clyth-http/releases/download/v0.1.1/web-0.1.1.zip",
+  "sourceBlake2b256": "a6d02b117ea77d8b4322d046023da68d653afaf7fb6920ead850c308859479b1",
+  "sourceSha256": "d9e381585696eb059793ab89437f0005b75baee03c19ecc4006ef71dad5b26b8",
+  "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/http",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
+  "version": "0.1.1"
+}

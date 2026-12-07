@@ -1,0 +1,8 @@
+{
+  "installedSDK": 6,
+  "guideSHA256": "b5cd17f02140137260556cc350c693da65cec4a17a208085bd17c6ad3cdbf304",
+  "nativePackageBuilds": {
+    "h2wire": "fdaca9cbad08357de34b1d21c2a9d8bb6dc935150ad9bb8935c064c345ede4b8",
+    "web": "93793f0d98f40af859e18f31a0cd39f75eb4683fe7dd3ee1191c795b954c7e33"
+  }
+}

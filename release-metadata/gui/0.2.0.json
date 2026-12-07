@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "df85cb2164d8aa9331bb8862750f734b896e8fe1578d2be407f87324554e31e6",
   "name": "gui",
   "noticeComponents": [
     {
@@ -10,14 +11,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.licenses.json",
-  "noticesBlake2b256": "a5029457fa7f7b8fb89d8450baef399f7a7391e237252ce5aaa5e5faf5d5dda1",
-  "noticesSha256": "077a99024ab6c7042c9005a632c67460f3d18a694cbba515476bd05a622a78e8",
+  "noticesBlake2b256": "b33f19589a40cb43a48d52a28b83f2e278d19af7c13476b88065558ac75b699f",
+  "noticesSha256": "11d910b313d413aa0309a856b075c9472d1cbe2119fe36c81ae4c30a940fac02",
+  "portableLock": "locks/gui@0.2.0.lock",
   "repository": "https://github.com/mali5820k/clyth-gui",
   "repositoryName": "clyth-gui",
   "scope": "GUI event and command module. The window presenter is a separate native tool.",
   "source": "https://github.com/mali5820k/clyth-gui/releases/download/v0.2.0/gui-0.2.0.zip",
-  "sourceBlake2b256": "548d09fb237328447492f947fb4e0eba21edb27b43c90d72ed9cf53285a69ada",
-  "sourceSha256": "a52190dbb59774cd28e79c833b07792d733629854c02aad38136e55303c925d9",
+  "sourceBlake2b256": "ea67d78f802ddb75183046b65765fa39b0bbdde44ce117e077ca382db5f5ef85",
+  "sourceSha256": "4db031bbbb1e9717353a78ba138c4208acdab60204543c93d5cfac9049dcbe56",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/gui",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.2.0"
 }

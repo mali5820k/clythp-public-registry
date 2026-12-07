@@ -1,0 +1,15 @@
+{
+  "compiler": "clyth-v1.0.0-a8108d5eac395e72903ef9822e7e73f037fc5fd4537bad28ec881378b03577d7",
+  "packagingRevision": 6,
+  "review": "../../INSTALLATION-INTEGRITY.md",
+  "scope": "ordinary malformed input, transaction recovery and source review; independent security certification remains outside this scope",
+  "sourceFiles": {
+    "native/session.c": "fac48855c67df64ab37fadc33a4e161611d097b9a6ee4f1e8c4d011a9744d880",
+    "src/bundle.clyth": "b282dde6d7fdaa3d26856e7bb6e3987b666318ea976c5bd5e65d71cddc824527",
+    "src/client.clyth": "e6a419db59a572d6fe2e0c941481c98d31bd44236d5e048b82cca5cc68328e1b",
+    "src/metadata.clyth": "b8db74b057ae567d32928e0317c07826fa3aa454bdb929dc6fd0bdf2cf98effa",
+    "src/publish.clyth": "8ed1c21846f109d827a1afd0e1b730c847eea8c3f3340f815ca175361a31596a",
+    "src/registry.clyth": "9181a54ac376414eb1d0c2663233827b01183cc0940df383f93ee75136933b31",
+    "src/store.clyth": "bb7442f6747cc9538b60504c7855aec35b6014ab58b062b96bb35a438f2bbee8"
+  }
+}

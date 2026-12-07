@@ -1,0 +1,35 @@
+{
+  "addedFromPending": [
+    "graphics",
+    "raycore"
+  ],
+  "finalIndexSha256": "15431e9df18c87df1ab35777c981739ddcc19b9464dcecff47c62d262e78b682",
+  "identitiesPreserved": true,
+  "newIndexRows": 21,
+  "oldIndexRows": 19,
+  "oldIndexSha256": "2ae835d0b4246c5f8cc126fb673b3e20909ef2026b6ff73fc0ef66b63e2b3651",
+  "previousIndexPinsRetainedAt": "cfd6b5c",
+  "previousPublicSnapshot": "mali5820k-clythp-public-registry-cfd6b5c",
+  "removedRows": [],
+  "unpublishedSourceRowsWithNewDigests": [
+    "aesgcm",
+    "cdb",
+    "cdb_cli",
+    "cdb_fingerprint",
+    "cdb_gui",
+    "digest",
+    "gui",
+    "h2wire",
+    "p256",
+    "serial",
+    "sha256",
+    "tlsclient",
+    "tlsio",
+    "tlskeys",
+    "tlsrecords",
+    "tlsserver",
+    "web",
+    "x25519",
+    "x509"
+  ]
+}

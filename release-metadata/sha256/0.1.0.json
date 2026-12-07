@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "5357c9136a0a45f94e2c6de117e2d5831a9b0656a439a1ffaafcc793b0df8a35",
   "name": "sha256",
   "noticeComponents": [
     {
@@ -14,14 +15,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.licenses.json",
-  "noticesBlake2b256": "f0458f8a4cf931c6669c1d30fa7f07bbb950e16a63516be3fc0225e015cc0021",
-  "noticesSha256": "e8638fe1a2ac7418b8f3b5e3886196a3bfd3d8757b75ec546bc16ea66b8701f1",
+  "noticesBlake2b256": "35522aee2b4702a3f19c09ec17fce9cb59e53867ddfa46d1bc79e7fd89337c03",
+  "noticesSha256": "5abb934a6a36cf8e9d40a97b53d43a18c80e13353601cbed2c1bc80d20c1639b",
+  "portableLock": "locks/sha256@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-sha256",
   "repositoryName": "clyth-sha256",
   "scope": "Public-data SHA-256.",
   "source": "https://github.com/mali5820k/clyth-sha256/releases/download/v0.1.0/sha256-0.1.0.zip",
-  "sourceBlake2b256": "fef5baf5fe5ee1cf47648f4223e388aa25b414c0e202c614e0b39c117aad5bbe",
-  "sourceSha256": "3018dfdfefb767ac1b4d31db72b67f4c4bc7a5ea7a2309dd9679d0a3a54ccdf2",
+  "sourceBlake2b256": "4be1c40f0adc1a1e26482e2a0db863e7b4a9b98541e532ae2295a637b72ad89c",
+  "sourceSha256": "0aa668c847e2ce4d5f711917eef14b80410c344248be9fac4ac77add5c787e13",
   "status": "qualified",
+  "upstreamSourceDirectory": "packages/incubator/sha256",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

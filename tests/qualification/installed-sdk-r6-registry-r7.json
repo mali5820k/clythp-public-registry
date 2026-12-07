@@ -1,0 +1,198 @@
+{
+  "admissionChecks": [
+    "server identity mismatch rejected",
+    "missing trust anchor rejected",
+    "source digest mismatch rejected before installation"
+  ],
+  "catalogPackages": 22,
+  "checkedPackages": [
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "57bb7a6b1740164d805125bb8331dede7c4beaff76226a5c6525b6dec6ad3f54",
+      "package": "aesgcm@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "aa719d4173f4ac0ba9c555b385c7483d7b93c76ae10a121cf0a7b97a1079490a",
+      "package": "cdb@0.1.0"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "13918bef681c8c05fc918ddc1f6a02602bb53d900c871774177921fdb039dded",
+      "package": "cdb_cli@0.1.0"
+    },
+    {
+      "dependencies": 2,
+      "onlineLockSha256": "8374a3f13aafbacc9f8fe2c9c10b20b2d42999eaeb0bc2ecdf3d923a0a8ab6b3",
+      "package": "cdb_fingerprint@0.1.0"
+    },
+    {
+      "dependencies": 2,
+      "onlineLockSha256": "15a4e1082f54687a1ba47833f2766727dc8fb859d91504b6db45a384f00a7e89",
+      "package": "cdb_gui@0.2.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "24aa537373afadf0d2977f5a8ef5b65bb44ead02acc2b94d9012affc57aadca1",
+      "package": "digest@0.1.0"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "4bef539f079ce2a30b028f2960546384c6877fc0e31a9f4cd6deca4c40d5b4c5",
+      "package": "graphics@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "900ccdc247ddf867a9652fe44238aa8a5eaa2a902c18c2e965ef3cfdbf77656e",
+      "package": "gui@0.2.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "57b279582f4fb3712219d7b2a354e66bbc30614616a2fcc9c6e0dedde60fe311",
+      "package": "h2wire@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "aa9702b77a056fdcbb999b0fd011e492ecb1dcbc780fa120bee0282205d1fc82",
+      "package": "p256@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "32e20fb00a3ee80bbca2daed0f5a5a4502069c4c889b64abefa3dbf7af571b7c",
+      "package": "raycore@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "597eaf05bde9f39cd1b385732f8eecde48f2e18453c109eb68107dec296a9695",
+      "package": "serial@0.1.2"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "1c4505e931dbbe623f00c707be28435789ff4770038888c8b576e84019caa072",
+      "package": "sha256@0.1.0"
+    },
+    {
+      "dependencies": 5,
+      "onlineLockSha256": "725e460e87bf13616c17539ef680169f9a4c921890977b54a07c4ad19dbdfa8a",
+      "package": "tlsclient@0.3.0"
+    },
+    {
+      "dependencies": 6,
+      "onlineLockSha256": "9469a7fa96f1e0abbd949847738c0149cabf39ec7de920be937d413eb4ac5776",
+      "package": "tlsio@0.2.1"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "95be6ef1d5ec040c7684cac958c57c3eff6e1af1b7aba655aefb32cdd75b6001",
+      "package": "tlskeys@0.1.0"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "bf3b0522ea3341fefce4df8749dbb82ca6c5f82c2b610f747bfa3f67c23ab9fd",
+      "package": "tlsrecords@0.2.0"
+    },
+    {
+      "dependencies": 6,
+      "onlineLockSha256": "a3b5dba3d6778ea69d594b91147737d1025c4a75ea97e9766a2416f26816241f",
+      "package": "tlsserver@0.1.0"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "10c4d09c572bd6ad9245374c3d7cdb07c257ebf90483cadc7b8a057800cf8951",
+      "package": "web@0.1.0"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "ff666dc61ec07251f20484fc49ac0f6466307a160e2a98a47a1ea33d47130b81",
+      "package": "web@0.1.1"
+    },
+    {
+      "dependencies": 0,
+      "onlineLockSha256": "99a771bfa68aa75119ade9b12b24c0e86b7006e385430ca295424c431645a37c",
+      "package": "x25519@0.1.0"
+    },
+    {
+      "dependencies": 1,
+      "onlineLockSha256": "c01a70dbc17e86cc63d438fe8d8d6ff9bc7f2b651aae836864f6f2e581882c7c",
+      "package": "x509@0.2.0"
+    }
+  ],
+  "cliSha256": "fa99267878dec8eafdd8499024a18543ca192a3b9fcfce7eb7fc9b7564b20a31",
+  "compilerSha256": "62c0ffda0a3b4c01e6302b0eaeabea08839fc266ac359a0af155bb82eaaf3983",
+  "exampleModules": {
+    "h2wire": "fdaca9cbad08357de34b1d21c2a9d8bb6dc935150ad9bb8935c064c345ede4b8",
+    "web": "d458549bf1828ac70f3bda7a853d518fc8e2df089bb167670ff44d341fcc4cd5"
+  },
+  "indexFetches": 25,
+  "lockedApplicationAndNotices": {
+    "onlineBuild": [
+      "2dc082eeba7aa45173fa21acfb05ff8a7270efb4c98cf50531e2a799e3a3e503",
+      "eb0d03b2c88ab99f47fff5b4eee118a1c5de91b449ad00bd539465063decb699"
+    ],
+    "originsStoppedRebuild": [
+      "2dc082eeba7aa45173fa21acfb05ff8a7270efb4c98cf50531e2a799e3a3e503",
+      "eb0d03b2c88ab99f47fff5b4eee118a1c5de91b449ad00bd539465063decb699"
+    ]
+  },
+  "offlineClosureCount": 22,
+  "originValidation": "destination authority and raw-index authority rebased onto localhost; GitHub organization, release paths, version and content digests retained",
+  "projectLockApplication": {
+    "executableSha256": "fc626824515cc30848b0aa51e2336dbf157bdad9a1e070fb1e8f060b887884bc",
+    "expectedOutput": "d7d31424aac3226a2fb157b142322acd50adca53568c92e6dc38d21c32a976ab",
+    "licenseIds": [
+      "cc",
+      "clyth",
+      "digest@0.1.0",
+      "mimalloc",
+      "monocypher-blake2b",
+      "musl",
+      "rapidhash",
+      "stc",
+      "stringzilla",
+      "tables-boost-unordered",
+      "tables-unordered-dense",
+      "tables-wyhash-lineage",
+      "zig"
+    ]
+  },
+  "provider": "installed SDK clythp",
+  "publicIndexTemplateSha256": "6731298fc400da4c2e5e026e285353470570769fac76cc5b87038cf6b9f3be46",
+  "publicNetworkUsed": false,
+  "qualification": "isolated authenticated localhost staging with a generated private test CA",
+  "registry": "https://raw.githubusercontent.com/mali5820k/clythp-public-registry/main/clyth-repo-store.json",
+  "rejectedInputs": {
+    "contradictory dependencies": {
+      "exit": 1,
+      "message": "clythp: conflicting versions: right@1.0.0 requires leaf@2.0.0; selected leaf@1.0.0"
+    },
+    "identical component records": {
+      "component": "monocypher-blake2b",
+      "instancesInNotice": 1
+    },
+    "license companion digest mismatch": {
+      "exit": 1,
+      "message": "clythp: package failed integrity verification: web@0.1.0",
+      "priorInstallationReverified": true
+    },
+    "missing package": {
+      "exit": 1,
+      "message": "clythp: unknown package: absentpackage@1.0.0"
+    },
+    "missing version": {
+      "exit": 1,
+      "message": "clythp: unknown package: digest@9.9.9"
+    },
+    "nonidentical component records": {
+      "exit": 1,
+      "message": "clythp: inconsistent license records for monocypher-blake2b"
+    },
+    "truncated source ZIP with matching digest": {
+      "exit": 1,
+      "message": "clythp: invalid package directory",
+      "priorInstallationReverified": true
+    }
+  },
+  "resolverSha256": "f2752b1e879819cabea4623d48cd532af8308a65c626d39849de658bbb2c680e",
+  "schemaVersion": 1,
+  "validatedRedirectReads": 116
+}

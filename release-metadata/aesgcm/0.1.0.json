@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "0ce1a1ad1b680d62f91d50145dd6cb4e52642dae2173b168034ccacc37675626",
   "name": "aesgcm",
   "noticeComponents": [
     {
@@ -18,14 +19,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.licenses.json",
-  "noticesBlake2b256": "be90eb10733ad5728ffc182f8449747224236b729f01469285134dc589434743",
-  "noticesSha256": "81631c519983917eb83406488fa2e31c143b5cf7cbacee29c6215c7b7d1ff4d3",
+  "noticesBlake2b256": "76cfc29fd7a1b78d9e65225aa5ed2e2715c52cef110d26ffbdf4ed51ba7d53ae",
+  "noticesSha256": "381d19a5979cb8f0ba6baf6704081502e70919d1b241f6e439e1c711e4f61498",
+  "portableLock": "locks/aesgcm@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-aesgcm",
   "repositoryName": "clyth-aesgcm",
   "scope": "Native AES-128-GCM; the candidate remains under security review.",
   "source": "https://github.com/mali5820k/clyth-aesgcm/releases/download/v0.1.0/aesgcm-0.1.0.zip",
-  "sourceBlake2b256": "dc3089c5b9e9926531af933642c8f778383030921f39f636af36869460141a1e",
-  "sourceSha256": "78405231c24a5a0c739443e1212350ec09ec642ce70ee66dc664f11d432fc768",
+  "sourceBlake2b256": "2a8fc93d04a488dc28547e953abd80eaa1065fb3db7c47a360b8831807dca029",
+  "sourceSha256": "b87b63771bdcdf1e491c665ea2e8984261f34d25447820baa832e15283809e8b",
   "status": "experimental",
+  "upstreamSourceDirectory": "experimental/native-tls/record",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

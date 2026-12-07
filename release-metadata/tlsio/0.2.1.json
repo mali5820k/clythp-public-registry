@@ -4,22 +4,70 @@
     "tlsclient@0.3.0"
   ],
   "license": "MIT",
+  "lockSha256": "5b3debc54e291cb79a7dde0138c950590eefeea78b79cf2b566c12bed318602d",
   "name": "tlsio",
   "noticeComponents": [
     {
+      "id": "mbedtls-hkdf",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-sha256",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-x509-profile",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "monocypher-ietf-aead",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "monocypher-x25519",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "sha256@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlsclient@0.3.0",
+      "spdx": "MIT"
+    },
+    {
       "id": "tlsio@0.2.1",
       "spdx": "MIT"
+    },
+    {
+      "id": "tlskeys@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlsrecords@0.2.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "x25519@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "x509@0.2.0",
+      "spdx": "MIT AND Apache-2.0"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.licenses.json",
-  "noticesBlake2b256": "72924088be8058dc4d7dbfc559ee8de762bb7ba1e5d36f00a230a45e8acae15a",
-  "noticesSha256": "18548b2787a9dae3fc0d812f79ff372713db7e99d7fb9d451c838e3020eaeb3c",
+  "noticesBlake2b256": "86beeaf4809172284bcc41c075b0267f52aa55816bda8479f8d8bb3f4a07522b",
+  "noticesSha256": "fff867b867345e8fecfbf8bd5eda4a5b47464f8dcc3e7370809758d4e5fe448b",
+  "portableLock": "locks/tlsio@0.2.1.lock",
   "repository": "https://github.com/mali5820k/clyth-tlsio",
   "repositoryName": "clyth-tlsio",
   "scope": "TLS client over caller-supplied stream or socket owners.",
   "source": "https://github.com/mali5820k/clyth-tlsio/releases/download/v0.2.1/tlsio-0.2.1.zip",
-  "sourceBlake2b256": "a3b8d37c99f57f58693d47173253a6316a0ca9433618ff3865a59a90e1dc5bfd",
-  "sourceSha256": "3de7c0103adc29526f2e706089f2d3e6ee42e3135bf4024eb38138a5b88b48c9",
+  "sourceBlake2b256": "d8bd5142c1d9180ac5d96b9359caec05b4f6b7e74d9edb245ef708b8699e7ea7",
+  "sourceSha256": "b41e18fd47c6a071c0b2b4bc7ba5f9d083400ba1d6afb2b8f0f3c55cddd4f5f6",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/tlsio",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.2.1"
 }

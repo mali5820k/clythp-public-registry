@@ -1,230 +1,197 @@
 #!/usr/bin/env python3
 # SPDX-FileCopyrightText: 2026 Muhammad H. Ali (mali5820k)
 # SPDX-License-Identifier: MIT
-"""Build local GitHub publication trees and validate them with the installed package manager."""
+"""Regenerate reviewed package repositories, hosted metadata and an offline mirror from local sources."""
 import argparse
-from importlib.machinery import SourceFileLoader
-from importlib.util import module_from_spec, spec_from_loader
+import hashlib
 import json
-import tarfile
-import sys
 import os
 from pathlib import Path
-import re
 import shutil
 import subprocess
+import sys
 import tempfile
-import zipfile
-
-HERE=Path(__file__).resolve().parent
-loader=SourceFileLoader("package_registry",str(HERE/"package-registry.py"))
-spec=spec_from_loader(loader.name,loader)
-registry=module_from_spec(spec)
-loader.exec_module(registry)
-NAME={"h2wire":"clyth-h2o", "web":"clyth-http"}
+from urllib.parse import urlsplit
 
 
-def planned_repo(row):
-    return NAME.get(row["name"],"clyth-"+row["name"].replace("_","-"))
+def load(path):
+    return json.loads(path.read_bytes())
 
 
-def stage(store, out, cli, owner, scratch):
-    rows=registry.verify_assets(store)
-    repos=out/"repositories"
-    repos.mkdir(parents=True)
-    central=repos/"clythp-public-registry"
-    central.mkdir()
-    assets=out/"release-assets"; assets.mkdir()
-    (central/"locks").mkdir()
-    (central/"release-metadata").mkdir()
-    check_env=dict(os.environ, HOME=str(scratch/"home"), PATH="", LC_ALL="C")
-    (scratch/"home").mkdir()
-    public_index={"schemaVersion":1,"packages":[]}
-    for entry in sorted(rows,key=lambda r:r["name"]):
-        row=dict(entry)
-        name=row["name"]
-        key=name+"@"+row["version"]
-        repo_name=planned_repo(row)
-        repository=f"https://github.com/{owner}/{repo_name}" if owner else None
-        repo=repos/repo_name
-        repo.mkdir()
-        with zipfile.ZipFile(store/row["source"]) as z:
-            for member in z.infolist():
-                dest=repo/member.filename
-                if dest.resolve()==repo or not dest.resolve().is_relative_to(repo):
-                    raise ValueError("invalid ZIP member path")
-                dest.parent.mkdir(parents=True,exist_ok=True)
-                dest.write_bytes(z.read(member))
-        # clythp merges all source sidecars and publishes one authoritatively checksummed
-        # notice object. Give direct file and multi-file SDK compilation the same closure.
-        notices=store/row["notices"]
-        for path in ["sources.txt",*(repo/"sources.txt").read_text().splitlines()]:
-            shutil.copyfile(notices,repo/(path+".licenses.json"))
-        cfg={"repository":repository,"repositoryName":repo_name, "status":row["status"], "scope":row["scope"]}
-        registry.write_json(repo/"official-package.json",cfg)
-        shutil.copyfile(HERE/"official-packages/build-release.py",repo/"build-release.py")
-        if not (repo/"README.md").is_file():
-            (repo/"README.md").write_text(f"# {name}\n\n{row['scope']}\n")
-        (repo/"RELEASING.md").write_text(
-            f"# {name} release\n\nThis package is independently versioned and targets Clyth {row['compiler']}. "
-            "Its source manifest specifies compile order. Install the versioned dependencies from "
-            "the official registry or supply their source manually. The compiler accepts explicit --module bindings.\n\n"
-            "Run `python3 build-release.py --out /path/to/new-release` with the installed SDK on PATH. "
-            "Compare the named source ZIP and its notice companion with a second local build. "
-            "Create the release tag matching vVERSION and attach the assets. Submit release.json "
-            "to the official registry through a reviewed pull request. Never replace published release bytes.\n")
-        dep_lock=store/row["portableLock"]
-        shutil.copyfile(dep_lock,repo/"release.lock")
-        shutil.copyfile(dep_lock,central/"locks"/dep_lock.name)
-        # Build from this repository in isolation, then compare its own assets with the frozen offline release.
-        release=assets/repo_name/("v"+row["version"])
-        subprocess.run([sys.executable,"-B",repo/"build-release.py","--cli",cli,"--out",release],
-                       cwd=scratch,check=True,stdout=subprocess.PIPE,env=check_env)
-        authored=registry.document(release/"release.json")
-        for field in ("source","notices"):
-            basename=Path(row[field]).name
-            registry.check(registry.sha(release/basename)==row[field+"Sha256"]==authored[field+"Sha256"],
-                           "independent source republication differs: "+key+" "+field)
-            if owner:
-                row[field]=authored[field]
-        if "repository" in row: row["upstreamSourceRepository"]=row.pop("repository")
-        row["repositoryName"]=repo_name
-        if owner: row["repository"]=repository
-        row["upstreamSourceDirectory"]=row.pop("sourceDirectory")
-        meta=central/"release-metadata"/name/(row["version"]+".json")
-        meta.parent.mkdir()
-        registry.write_json(meta,row)
-        public_index["packages"].append(row)
-    exported=[]
-    supplemental = registry.document(store/registry.INDEX)["supplementalArtifacts"]
-    current = {}
-    for asset in supplemental:
-        version = tuple(int(n) for n in asset["version"].split("."))
-        current[asset["id"]] = max(current.get(asset["id"], ()), version)
-    for asset in supplemental:
-        src=store/asset["archive"]
-        repo_name=asset["repositoryName"]
-        repo=repos/repo_name
-        repository=f"https://github.com/{owner}/{repo_name}" if owner else None
-        release=assets/repo_name/("v"+asset["version"])
-        release.mkdir(exist_ok=True,parents=True)
-        shutil.copyfile(src,release/src.name)
-        hosted_asset=dict(asset)
-        if owner:
-            hosted_asset.update(repository=repository,archive=repository+"/releases/download/v"+asset["version"]+"/"+src.name)
-        exported.append(hosted_asset)
-        version = tuple(int(n) for n in asset["version"].split("."))
-        if version == current[asset["id"]] and asset["id"] in ("native-service-tools", "native-tls-preview"):
-            # This review-only closure is independently versioned. Preserve its exact
-            # source layout, even where the qualified profiles require different ABIs.
-            repo.mkdir()
-            with tarfile.open(src) as archive:
-                for member in archive:
-                    _, relative=member.name.split("/",1)
-                    if asset["id"] == "native-service-tools" and relative.endswith("/openssl-3.5.9.tar.gz"):
-                        # This original pinned dependency is already in the downloadable release.
-                        continue
-                    if relative.split("/")[0] in ("source","reproduction") or relative in ("README.md","LICENSE","ExternalLicenses.experimental.json","manifest.json"):
-                        dest=repo/relative
-                        if not member.isfile() or not dest.resolve().is_relative_to(repo):
-                            raise ValueError("invalid supplemental source member")
-                        dest.parent.mkdir(parents=True,exist_ok=True)
-                        dest.write_bytes(archive.extractfile(member).read())
-            if asset["id"] == "native-service-tools":
-                (repo/"UPSTREAM.md").write_text(
-                    "The full release includes the pinned OpenSSL source for offline builds. "
-                    "For a source checkout, restore the exact original archive listed under "
-                    "source/third-party/h2o-bench/ in manifest.json from that release. "
-                    "The source/ExternalLicenses.json OpenSSL record includes the upstream "
-                    "download URL, complete license and SHA-256 pin.\n")
-            registry.write_json(repo/"qualification-scope.json",hosted_asset)
-        sums=[p for p in sorted(release.iterdir()) if p.name!="SHA256SUMS"]
-        (release/"SHA256SUMS").write_text("".join(registry.sha(p)+"  "+p.name+"\n" for p in sums))
-    public_index["supplementalArtifacts"]=exported
-    public_index["githubOwner"]=owner
-    index_name=registry.INDEX if owner else "clyth-repo-store.template.json"
-    registry.write_json(central/index_name,public_index)
-    shutil.copyfile(store/"LICENSE",central/"LICENSE")
-    for p in (central, out):
-        shutil.copyfile(HERE/"official-packages/PUBLICATION.md",p/"README.md")
-    if owner:
-        raw=f"https://raw.githubusercontent.com/{owner}/clythp-public-registry/main/{registry.INDEX}"
-        registry.write_json(central/"clythp.config.example.json",{"schemaVersion":1,"sources":[{"index":raw}]})
-    matrix=registry.document(store/"qualified-packages.json")
-    matrix["supplementalArtifacts"]=exported
-    hosted={r["name"]:r for r in public_index["packages"]}
-    for r in matrix["packages"]:
-        published=hosted[r["name"]]
-        r.update(repositoryName=published["repositoryName"], source=published["source"], notices=published["notices"])
-        if owner: r["repository"]=published["repository"]
-    registry.write_json(central/"qualified-packages.json",matrix)
-    # Read hosted URLs through the real resolver, without attempting to contact
-    # unpublished repositories. Install those exact locks from the offline mirror.
-    validation_index=central/index_name
-    if not owner:
-        validation_index=store/index_name
-        shutil.copyfile(central/index_name,validation_index)
-    registry.write_json(scratch/"home/.clythp.json",{"schemaVersion":1,"sources":[{"index":str(validation_index)}]})
-    cli_logs=[]
-    for row in public_index["packages"]:
-        key=row["name"]+"@"+row["version"]
-        lock=scratch/(key+".remote.lock")
-        subprocess.run([cli,"lock",key,"-o",lock],check=True,env=check_env,stdout=subprocess.PIPE)
-        portable=(store/row["portableLock"]).read_text().splitlines()[1:]
-        resolved=lock.read_text().splitlines()
-        registry.check(resolved[0]=="clythp-lock-v3" and ["\t".join(x.split("\t")[:4]) for x in resolved[1:]]==portable,
-                       f"published index and offline lock disagree for {key}")
-        for entry in resolved[1:]:
-            fields=entry.split("\t"); pkg=fields[0].split("@")[0]
-            locations=[hosted[pkg][field] for field in ("source","notices")]
-            if not owner: locations=[str(store/location) for location in locations]
-            registry.check(fields[4:6]==locations,"incorrect resolved source or notice location")
-        downloaded=scratch/"sync"/key
-        subprocess.run([cli,"--offline","--registry",store,"sync",lock,"--dest",downloaded],check=True,env=check_env,stdout=subprocess.PIPE)
-        registry.check((downloaded/"current"/key/"package.json").is_file(),f"missing selected release {key}")
-        cli_logs.append(key)
-    registry.write_json(out/"qualification.json",dict(schemaVersion=1,owner=owner,networkPublication=False,
-        compilerVersion="1.0.0",cliSha256=registry.sha(cli),offlineIndexSha256=registry.sha(store/registry.INDEX),
-        proposedPublicIndexSha256=registry.sha(central/index_name),packages=cli_logs,
-        checks=["clean standalone republication matches both original release digests for each package",
-                "isolated user-level configuration loads staged index and matches every portable closure",
-                "real offline sync installs every located lock using the local object mirror"]))
-    inventory=[p for p in sorted(out.rglob("*")) if p.is_file()]
-    (out/"SHA256SUMS").write_text("".join(f"{registry.sha(p)}  {p.relative_to(out).as_posix()}\n" for p in inventory))
+def put(path, obj):
+    path.parent.mkdir(parents=True,exist_ok=True)
+    path.write_text(json.dumps(obj,sort_keys=True,indent=2,ensure_ascii=False)+'\n')
+
+
+def hashfile(path, alg='sha256'):
+    digest = hashlib.sha256() if alg == 'sha256' else hashlib.blake2b(digest_size=32)
+    with path.open('rb') as stream:
+        while chunk := stream.read(1024*1024):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def require(condition, problem):
+    if not condition:
+        raise ValueError(problem)
+
+
+def write_sums(directory, *, recursive=False):
+    files = directory.rglob('*') if recursive else directory.iterdir()
+    files = sorted(p for p in files if p.is_file() and p != directory/'SHA256SUMS')
+    (directory/'SHA256SUMS').write_text(''.join(hashfile(p)+'  '+p.relative_to(directory).as_posix()+'\n' for p in files))
+
+
+def run(argv, work):
+    env = {'HOME':str(work/'home'),'PATH':os.defpath,'LC_ALL':'C','TMPDIR':str(work)}
+    return subprocess.run(argv,cwd=work,env=env,capture_output=True,text=True,check=True)
+
+
+def prepare(options, work, mirror):
+    registry=options.registry.resolve()
+    workspace=options.workspace.resolve()
+    cli=options.cli.resolve(strict=True)
+    (work/'home').mkdir()
+    (mirror/'locks').mkdir(parents=True)
+    index = load(registry/'clyth-repo-store.json')
+    settings=load(registry/'qualified-packages.json')
+    previous = {row['name']+'@'+row['version']:row for row in index['packages']}
+    # These per-release records retain maintainer-reviewed policy and provenance fields.
+    # To register a new version, add its record before running this command.
+    declared = [(p,load(p)) for p in sorted((registry/'release-metadata').glob('*/*.json'))]
+    rows = []
+    packs={}
+    seen=set()
+    for path, policy in declared:
+        name,version=policy['name'],policy['version']
+        key=name+'@'+version
+        require(path==registry/'release-metadata'/name/(version+'.json') and key not in seen,'invalid registration '+key)
+        seen.add(key)
+        repository=workspace/policy['repositoryName']
+        require(repository.resolve().parent==workspace and repository.name==policy['repositoryName'],'invalid checkout name')
+        tag='v'+version
+        location=repository/'artifacts'/tag
+        manifest=load(repository/'package.json')
+        if manifest['name']==name and manifest['version']==version:
+            # Build in an isolated catalog and reproduce it in an independent second catalog.
+            generated=work/'build'/key
+            repeated=work/'repeat'/key
+            for dest in (generated,repeated):
+                run([sys.executable,'-B',repository/'build-release.py','--cli',cli,'--out',dest],work)
+            for original in generated.iterdir():
+                require(original.read_bytes()==(repeated/original.name).read_bytes(),'rebuild differed: '+key+'/'+original.name)
+            authored=load(generated/'release.json')
+            location.mkdir(exist_ok=True,parents=True)
+            for artifact in generated.iterdir():
+                if artifact.name=='SHA256SUMS':
+                    continue
+                existing=location/artifact.name
+                if existing.exists() and existing.read_bytes()!=artifact.read_bytes() and not options.initial_publication:
+                    raise ValueError('sealed release differs: '+key+'/'+artifact.name+'; create a new version')
+                shutil.copyfile(artifact, existing)
+            packs[key]=repository
+        else:
+            # Sealed older versions get their own release assets. clythp's catalog below is
+            # reconstructed from those assets as well as from newly built local packages.
+            authored=load(location/'release.json')
+        require(authored['name']==name and authored['version']==version,'release identity differs: '+key)
+        row=dict(policy)
+        row.update(authored)
+        require(row['repository']=='https://github.com/'+index['githubOwner']+'/'+row['repositoryName'],
+                'unexpected repository URL: '+key)
+        for field in ('source','notices'):
+            filename=urlsplit(row[field]).path.rsplit('/',1)[-1]
+            asset=location/filename
+            require(hashfile(asset)==row[field+'Sha256'] and hashfile(asset,'blake2b')==row[field+'Blake2b256'],'incorrect release digest: '+key)
+            target=mirror/'releases'/name/version/filename
+            target.parent.mkdir(parents=True,exist_ok=True)
+            shutil.copyfile(asset,target)
+            objects=mirror/'objects'
+            objects.mkdir(exist_ok=True)
+            shutil.copyfile(asset,objects/row[field+'Blake2b256'])
+        rows.append(row)
+        write_sums(location)
+    require(set(previous)<=seen,'omitted an existing registered package')
+    rows.sort(key=lambda r:(r['name'],tuple(map(int,r['version'].split('.')))))
+    ranges=any('@^' in dep or '@~' in dep for row in rows for dep in row['dependencies'])
+    releases='clythp-index-v2\n' if ranges else 'clythp-index-v1\n'
+    for row in rows:
+        key=row['name']+'@'+row['version']
+        releases+='\t'.join([key,row['sourceBlake2b256'],row['noticesBlake2b256'],','.join(row['dependencies']) or '-'])+'\n'
+    (mirror/'index').write_text(releases)
+    for row in rows:
+        key=row['name']+'@'+row['version']
+        row['portableLock']='locks/'+key+'.lock'
+        lock=mirror/row['portableLock']
+        run([cli,'--registry',mirror,'lock',key,'-o',lock],work)
+        lock.chmod(0o644)
+        row['lockSha256']=hashfile(lock)
+        (registry/'locks').mkdir(exist_ok=True)
+        shutil.copyfile(lock,registry/row['portableLock'])
+        if key in packs: shutil.copyfile(lock,packs[key]/'release.lock')
+        put(registry/'release-metadata'/row['name']/(row['version']+'.json'),row)
+    index['packages']=rows
+    hosted=[];local=[]
+    for item in index['supplementalArtifacts']:
+        row=dict(item)
+        name=urlsplit(row['archive']).path.rsplit('/',1)[-1]
+        release=workspace/row['repositoryName']/'artifacts'/('v'+row['version'])
+        src=release/name
+        # Supplemental native binaries have an independent qualification boundary.
+        # New bytes require a reviewed hash from their maintainer.
+        require(hashfile(src)==row['sha256'],'supplement differs from its qualified SHA-256: '+name)
+        row['blake2b256']=hashfile(src,'blake2b')
+        hosted.append(row)
+        relative='supplements/'+name
+        (mirror/'supplements').mkdir(exist_ok=True)
+        shutil.copyfile(src,mirror/relative)
+        local.append(dict(row,archive=relative))
+        write_sums(release)
+    index['supplementalArtifacts']=hosted
+    put(registry/'clyth-repo-store.json',index)
+    settings.update(packages=rows,supplementalArtifacts=hosted)
+    put(registry/'qualified-packages.json',settings)
+    pending=registry/'pending-packages.json'
+    if pending.is_file():
+        put(pending,[r for r in load(pending) if r['name']+'@'+r['version'] not in seen])
+    offline=[]
+    for row in rows:
+        loc=dict(row)
+        for field in ('source','notices'):
+            loc[field]='releases/'+row['name']+'/'+row['version']+'/'+row[field].rsplit('/',1)[-1]
+        offline.append(loc)
+        put(mirror/'releases'/row['name']/row['version']/'release.json',loc)
+    put(mirror/'clyth-repo-store.json',dict(index,packages=offline,supplementalArtifacts=local))
+    put(mirror/'qualified-packages.json',dict(settings,packages=offline,supplementalArtifacts=local))
+    shutil.copyfile(registry/'LICENSE',mirror/'LICENSE')
+    if (registry/'OFFLINE.md').exists(): shutil.copyfile(registry/'OFFLINE.md',mirror/'README.md')
+    write_sums(mirror,recursive=True)
+    run([sys.executable,'-B',registry/'tools/verify-registry.py','--workspace',workspace],work)
+    return rows
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--owner",help="bind to an explicit GitHub owner; the default prepares owner-neutral repository trees")
-    p.add_argument("--archive",type=Path,required=True,help="qualified offline source package tar.gz")
-    p.add_argument("--cli",type=Path,required=True)
-    p.add_argument("--out",type=Path,required=True,help="a new staging directory")
-    p.add_argument("--bundle",type=Path,help="also create a deterministic tar.gz for the prepared source repositories and release assets")
-    args=p.parse_args()
-    if args.owner and (not re.fullmatch(r"[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,37}[a-zA-Z0-9])?",args.owner) or "--" in args.owner):
-        p.error("invalid GitHub owner")
-    dest=args.out.resolve()
-    if dest.exists():p.error("choose a new staging directory")
-    dest.parent.mkdir(parents=True,exist_ok=True)
-    with tempfile.TemporaryDirectory(dir=dest.parent) as temporary:
-        work=Path(temporary)
-        store=registry.unpack(args.archive.resolve(strict=True),work/"mirror")
-        stage(store,work/"staged",args.cli.resolve(strict=True),args.owner,work)
-        (work/"staged").rename(dest)
-    if args.bundle:
-        bundle=args.bundle.resolve()
-        if bundle.is_relative_to(dest):
-            p.error("--bundle must be outside --out")
-        bundle.parent.mkdir(parents=True,exist_ok=True)
-        with tempfile.TemporaryDirectory(dir=bundle.parent) as td:
-            scratch=Path(td)/"bundle.tar.gz"
-            registry.archive_store(dest,scratch,bundle.name.removesuffix(".tar.gz"))
-            if bundle.exists() and registry.sha(bundle)!=registry.sha(scratch):
-                raise ValueError("different archive already exists at "+str(bundle))
-            if not bundle.exists(): scratch.rename(bundle)
-        bundle.with_name(bundle.name+".sha256").write_text(registry.sha(bundle)+"  "+bundle.name+"\n")
-    print(dest/"repositories/clythp-public-registry"/(registry.INDEX if args.owner else "clyth-repo-store.template.json"))
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--initial-publication',action='store_true',help='replace local draft bytes at an initial unpublished tag; never use on published releases')
+    parser.add_argument('--registry',type=Path,default=Path(__file__).resolve().parents[1])
+    parser.add_argument('--workspace',type=Path,required=True,help='sibling package repositories including artifacts/vVERSION')
+    parser.add_argument('--cli',type=Path,required=True,help='installed production clythp')
+    parser.add_argument('--mirror',type=Path,required=True,help='new directory for the standalone offline mirror')
+    a=parser.parse_args()
+    mirror=a.mirror.resolve()
+    if mirror.exists():parser.error('choose a new destination for --mirror')
+    mirror.parent.mkdir(parents=True,exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=mirror.parent) as td:
+        work=Path(td)
+        try:
+            staging=work/'mirror'
+            rows=prepare(a,work,staging)
+            staging.rename(mirror)
+        except subprocess.CalledProcessError as error:
+            print(error.stderr,file=sys.stderr)
+            raise
+    print('Reproduced and verified',len(rows),'source releases. Offline store:',mirror)
 
 
-if __name__=="__main__":
+if __name__=='__main__':
     main()

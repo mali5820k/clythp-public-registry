@@ -1,1 +1,30 @@
-{"schemaVersion": 1, "components": []}
+{
+  "components": [],
+  "projectLicense": {
+    "credits": [
+      "Copyright (c) 2026 mali5820k",
+      "2026 Muhammad H. Ali — additions"
+    ],
+    "licenseFiles": [
+      {
+        "path": "LICENSE",
+        "sha256": "9057c6e532a997d54ab2d939fdbeb52c6db0f0c316c1b8b130532919f4247544",
+        "text": "MIT License\n\nCopyright (c) 2026 mali5820k\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.\n"
+      }
+    ],
+    "spdx": "MIT"
+  },
+  "publication": {
+    "components": [],
+    "identity": "Clyth public source-package registry",
+    "notes": [
+      {
+        "text": "The index names repositories, archives and corresponding notice companions. A metadata row references an implementation; it does not copy the package into this repository. Checked package licenses travel with the respective payloads and generated executables.",
+        "title": "Registration boundary"
+      }
+    ],
+    "origin": "The existing public registry retains its original 2026 mali5820k copyright and MIT terms. Publication metadata and tooling were authored by Muhammad H. Ali in 2026. Package authors and the upstream origins of implementations are recorded by independently hosted release assets.",
+    "scope": "This repository distributes index metadata, integrity digests, lockfiles and original registry tooling."
+  },
+  "schemaVersion": 1
+}

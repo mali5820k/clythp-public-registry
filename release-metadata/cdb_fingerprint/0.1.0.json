@@ -5,22 +5,38 @@
     "sha256@0.1.0"
   ],
   "license": "MIT",
+  "lockSha256": "985e9742e1ef13dc2b13f49273cfa9568a1d28a8f3f1b36912c43848c15f494a",
   "name": "cdb_fingerprint",
   "noticeComponents": [
     {
+      "id": "cdb@0.1.0",
+      "spdx": "MIT"
+    },
+    {
       "id": "cdb_fingerprint@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "mbedtls-sha256",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "sha256@0.1.0",
       "spdx": "MIT"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-cdb-fingerprint/releases/download/v0.1.0/cdb_fingerprint-0.1.0.licenses.json",
-  "noticesBlake2b256": "a11ff2e7f797ded89ce2a6246684dce274fee76743b5ec7784b0f1ddc6c06958",
-  "noticesSha256": "b5e4e9902ace4d50aa96ad26b8839b1828e9c5558133f4a155c23df81c25b24d",
+  "noticesBlake2b256": "038ffeed189ef4ec12a66742910a29c017f811f91c701106d4dbe27baa65e9d5",
+  "noticesSha256": "fc9b23e39e3e2106a22adb19c43dfd0e148f813a64cf6b79e88939986dbd36f8",
+  "portableLock": "locks/cdb_fingerprint@0.1.0.lock",
   "repository": "https://github.com/mali5820k/clyth-cdb-fingerprint",
   "repositoryName": "clyth-cdb-fingerprint",
   "scope": "Standalone debugger application using cdb and sha256.",
   "source": "https://github.com/mali5820k/clyth-cdb-fingerprint/releases/download/v0.1.0/cdb_fingerprint-0.1.0.zip",
-  "sourceBlake2b256": "abe8a325dfde8076e576c40024531412d0e263a72c99c2293aabaae43957609e",
-  "sourceSha256": "f4e859820a0160d8b0583b5ba38618ba6b3e574e4f34d264f4dd73028619477e",
+  "sourceBlake2b256": "b5a1c996180e8addf319a1fce16c72fa36e0fe6b542f753231e299cdbc57482f",
+  "sourceSha256": "dbfa95adec71c1fbed2b77bf485ad344f67d5171273732ac1980c4a961b51ff2",
   "status": "experimental",
+  "upstreamSourceDirectory": "ecosystem/cdb/examples/fingerprint",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.0"
 }

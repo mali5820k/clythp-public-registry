@@ -1,0 +1,304 @@
+{
+  "allTransitiveRowsMatchedFullRecords": true,
+  "completeTagInventories": 25,
+  "distinctComponentIds": 48,
+  "records": [
+    {
+      "companionComponentIds": [
+        "aesgcm@0.1.0",
+        "bearssl-ct-aes-sbox",
+        "cifra-gf128"
+      ],
+      "externalComponentIds": [
+        "bearssl-ct-aes-sbox",
+        "cifra-gf128"
+      ],
+      "package": "aesgcm@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "cdb@0.1.0"
+      ],
+      "externalComponentIds": [],
+      "package": "cdb@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "cdb@0.1.0",
+        "cdb_cli@0.1.0"
+      ],
+      "externalComponentIds": [],
+      "package": "cdb_cli@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "cdb@0.1.0",
+        "cdb_fingerprint@0.1.0",
+        "mbedtls-sha256",
+        "sha256@0.1.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-sha256"
+      ],
+      "package": "cdb_fingerprint@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "cdb@0.1.0",
+        "cdb_gui@0.2.0",
+        "gui@0.2.0"
+      ],
+      "externalComponentIds": [],
+      "package": "cdb_gui@0.2.0"
+    },
+    {
+      "companionComponentIds": [
+        "digest@0.1.0",
+        "monocypher-blake2b"
+      ],
+      "externalComponentIds": [
+        "monocypher-blake2b"
+      ],
+      "package": "digest@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "graphics@0.1.0",
+        "gui-glad",
+        "gui-inter-fonts",
+        "gui-liberation-mono",
+        "gui-msf-gif",
+        "gui-qoi",
+        "gui-rl-gputex",
+        "gui-rprand",
+        "gui-sdefl",
+        "gui-sdl2",
+        "gui-stb",
+        "gui@0.2.0",
+        "mimalloc",
+        "musl",
+        "raygui",
+        "raylib",
+        "zig"
+      ],
+      "externalComponentIds": [
+        "gui-glad",
+        "gui-inter-fonts",
+        "gui-liberation-mono",
+        "gui-msf-gif",
+        "gui-qoi",
+        "gui-rl-gputex",
+        "gui-rprand",
+        "gui-sdefl",
+        "gui-sdl2",
+        "gui-stb",
+        "mimalloc",
+        "musl",
+        "raygui",
+        "raylib",
+        "zig"
+      ],
+      "package": "graphics@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "gui@0.2.0"
+      ],
+      "externalComponentIds": [],
+      "package": "gui@0.2.0"
+    },
+    {
+      "companionComponentIds": [
+        "h2o",
+        "h2wire@0.1.0"
+      ],
+      "externalComponentIds": [
+        "h2o"
+      ],
+      "package": "h2wire@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "bearssl-i31-p256-ecdh",
+        "p256@0.1.0"
+      ],
+      "externalComponentIds": [
+        "bearssl-i31-p256-ecdh"
+      ],
+      "package": "p256@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "raycore@0.1.0",
+        "raygui",
+        "raylib"
+      ],
+      "externalComponentIds": [
+        "raygui",
+        "raylib"
+      ],
+      "package": "raycore@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "serial@0.1.2"
+      ],
+      "externalComponentIds": [],
+      "package": "serial@0.1.2"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-sha256",
+        "sha256@0.1.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-sha256"
+      ],
+      "package": "sha256@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519",
+        "sha256@0.1.0",
+        "tlsclient@0.3.0",
+        "tlskeys@0.1.0",
+        "tlsrecords@0.2.0",
+        "x25519@0.1.0",
+        "x509@0.2.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519"
+      ],
+      "package": "tlsclient@0.3.0"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519",
+        "sha256@0.1.0",
+        "tlsclient@0.3.0",
+        "tlsio@0.2.1",
+        "tlskeys@0.1.0",
+        "tlsrecords@0.2.0",
+        "x25519@0.1.0",
+        "x509@0.2.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519"
+      ],
+      "package": "tlsio@0.2.1"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "sha256@0.1.0",
+        "tlskeys@0.1.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256"
+      ],
+      "package": "tlskeys@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "monocypher-ietf-aead",
+        "tlsrecords@0.2.0"
+      ],
+      "externalComponentIds": [
+        "monocypher-ietf-aead"
+      ],
+      "package": "tlsrecords@0.2.0"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519",
+        "openssl",
+        "sha256@0.1.0",
+        "tlsclient@0.3.0",
+        "tlskeys@0.1.0",
+        "tlsrecords@0.2.0",
+        "tlsserver@0.1.0",
+        "x25519@0.1.0",
+        "x509@0.2.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-hkdf",
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "monocypher-ietf-aead",
+        "monocypher-x25519",
+        "openssl"
+      ],
+      "package": "tlsserver@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "h2o",
+        "h2wire@0.1.0",
+        "web@0.1.0"
+      ],
+      "externalComponentIds": [
+        "h2o"
+      ],
+      "package": "web@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "h2o",
+        "h2wire@0.1.0",
+        "web@0.1.1"
+      ],
+      "externalComponentIds": [
+        "h2o"
+      ],
+      "package": "web@0.1.1"
+    },
+    {
+      "companionComponentIds": [
+        "monocypher-x25519",
+        "x25519@0.1.0"
+      ],
+      "externalComponentIds": [
+        "monocypher-x25519"
+      ],
+      "package": "x25519@0.1.0"
+    },
+    {
+      "companionComponentIds": [
+        "mbedtls-sha256",
+        "mbedtls-x509-profile",
+        "sha256@0.1.0",
+        "x509@0.2.0"
+      ],
+      "externalComponentIds": [
+        "mbedtls-sha256",
+        "mbedtls-x509-profile"
+      ],
+      "package": "x509@0.2.0"
+    }
+  ],
+  "schemaVersion": 1,
+  "sourcePackages": 22,
+  "supplements": 4
+}

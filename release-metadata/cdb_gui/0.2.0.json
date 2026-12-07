@@ -5,22 +5,34 @@
     "gui@0.2.0"
   ],
   "license": "MIT",
+  "lockSha256": "e0e25089115b4fd787594ddeefd77b683dfa0bc7adcd508c84cc88eb1d91844d",
   "name": "cdb_gui",
   "noticeComponents": [
     {
+      "id": "cdb@0.1.0",
+      "spdx": "MIT"
+    },
+    {
       "id": "cdb_gui@0.2.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "gui@0.2.0",
       "spdx": "MIT"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.licenses.json",
-  "noticesBlake2b256": "55b83906c5ef0ce97a40c97d4765a677c9c890b492f3b5039adbc0b8caa31f4c",
-  "noticesSha256": "be56e12595ed39d17a36d8944cca48e167ef97b1ab79df4d0fb2c8abff14b625",
+  "noticesBlake2b256": "96ec293d0539c111fd47edb19e9892e5c468f2023cae467549d1276fbc79e757",
+  "noticesSha256": "53b9d67ac1fd3be7dc0dc8d17d15c6d1975960c30daa71353937675b345bf28c",
+  "portableLock": "locks/cdb_gui@0.2.0.lock",
   "repository": "https://github.com/mali5820k/clyth-cdb-gui",
   "repositoryName": "clyth-cdb-gui",
   "scope": "GUI debugger client using the separate window presenter.",
   "source": "https://github.com/mali5820k/clyth-cdb-gui/releases/download/v0.2.0/cdb_gui-0.2.0.zip",
-  "sourceBlake2b256": "2359ab8cd66e195e63c3b905d3b55b049bdfb2863f18a2acbd38d6d33df713f2",
-  "sourceSha256": "8ac27bdf16a427f56981ce632b0519dbbee543025add1c99c89464781e212991",
+  "sourceBlake2b256": "1860171ffc63704b07bf35318a709ddde11cc5356bc431fa4494ad85d1a942e8",
+  "sourceSha256": "892fda684632b12d9077390914e9ec059935adac355705effa7ef5a018301ae8",
   "status": "experimental",
+  "upstreamSourceDirectory": "ecosystem/cdb/gui",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.2.0"
 }

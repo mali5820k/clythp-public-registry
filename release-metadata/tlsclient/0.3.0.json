@@ -8,22 +8,66 @@
     "x509@0.2.0"
   ],
   "license": "MIT",
+  "lockSha256": "4b578eb7171541e9004141f27b118345540348e99fb2c6417dac57bc9771f250",
   "name": "tlsclient",
   "noticeComponents": [
     {
+      "id": "mbedtls-hkdf",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-sha256",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "mbedtls-x509-profile",
+      "spdx": "Apache-2.0"
+    },
+    {
+      "id": "monocypher-ietf-aead",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "monocypher-x25519",
+      "spdx": "BSD-2-Clause"
+    },
+    {
+      "id": "sha256@0.1.0",
+      "spdx": "MIT"
+    },
+    {
       "id": "tlsclient@0.3.0",
       "spdx": "MIT"
+    },
+    {
+      "id": "tlskeys@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "tlsrecords@0.2.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "x25519@0.1.0",
+      "spdx": "MIT"
+    },
+    {
+      "id": "x509@0.2.0",
+      "spdx": "MIT AND Apache-2.0"
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-tlsclient/releases/download/v0.3.0/tlsclient-0.3.0.licenses.json",
-  "noticesBlake2b256": "81a065aec87d7ab76e1f232cb7009af46a7e3e15f907273e1b650fad86848b28",
-  "noticesSha256": "dceb0eb4155c9e11e201b7070c2bd2c02922e04e03ebc256561b14c8fd946cdc",
+  "noticesBlake2b256": "72e268a97c55da2b00b59e27b185ef54483c4155c7e017c4185f104ddf73e7a8",
+  "noticesSha256": "974ed3ac051a1be1ff4b7a56e94ec67125e30313c2802309415243fcb8be6feb",
+  "portableLock": "locks/tlsclient@0.3.0.lock",
   "repository": "https://github.com/mali5820k/clyth-tlsclient",
   "repositoryName": "clyth-tlsclient",
   "scope": "Native TLS 1.3 client with an explicitly selected trust anchor.",
   "source": "https://github.com/mali5820k/clyth-tlsclient/releases/download/v0.3.0/tlsclient-0.3.0.zip",
-  "sourceBlake2b256": "8a67b27d1e9e1fae00fd4582df4bab51d0341e5ac96dda599d57a9d3160dd11a",
-  "sourceSha256": "2a81161485e4db8aaac05887a9a51febc89b565776cd43e2cc742d82f178469f",
+  "sourceBlake2b256": "437b79d7ed221e19084b50c0c23537f80c208975285bf74b619e939767951963",
+  "sourceSha256": "6694c363124d78c80f76b9e6473189c25e5331046510496181042a389da23216",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/tlsclient",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.3.0"
 }

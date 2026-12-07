@@ -1,5 +1,11 @@
 # Implementation provenance
 
-This registry contains release metadata, not library implementations. Its schema and package identities follow the Clyth revision 5 publication tooling in the supplied Cobralyth source archive. The registry does not relicense indexed packages. See each package release’s notice companion for original copyright, licenses and applicable upstream revisions.
+Clyth public source-package registry.
 
-The initial 19 source ZIPs and notice companions were reconstructed using the deterministic publication format and matched the existing SHA-256 pins in `scripts/official-packages/prior-releases.json`. The corresponding BLAKE2b-256 hashes were computed from those exact bytes.
+The existing public registry retains its original 2026 mali5820k copyright and MIT terms. Publication metadata and tooling were authored by Muhammad H. Ali in 2026. Package authors and the upstream origins of implementations are recorded by independently hosted release assets.
+
+## Registration boundary
+
+The index names repositories, archives and corresponding notice companions. A metadata row references an implementation; it does not copy the package into this repository. Checked package licenses travel with the respective payloads and generated executables.
+
+See [the license index](ExternalLicenses.md) for copyright holders, exact license texts and source references.

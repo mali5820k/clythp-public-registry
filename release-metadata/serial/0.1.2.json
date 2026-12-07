@@ -2,6 +2,7 @@
   "compiler": "1.0.0",
   "dependencies": [],
   "license": "MIT",
+  "lockSha256": "5b69d8f8d0fa2acc6833e038125f6c14dcbe7187912f7464c986af3d91bdb32c",
   "name": "serial",
   "noticeComponents": [
     {
@@ -10,14 +11,17 @@
     }
   ],
   "notices": "https://github.com/mali5820k/clyth-serial/releases/download/v0.1.2/serial-0.1.2.licenses.json",
-  "noticesBlake2b256": "52e4a5e1b4c3d22e32e284804373e8749fc8c4a5f14eef3b153bfc7da5bdbef5",
-  "noticesSha256": "e3646c7f54ae228f3e3cb8130b5fcc0f3f2cc473b74ce68de2ef9892945f77c6",
+  "noticesBlake2b256": "d047ce20160ff6b2cf141645879d1b6a84bb73711885d3d48108107f6b575ad2",
+  "noticesSha256": "7034ded6d2704bf381027f8d907c70eb2c3c2a385ca1fc48c50e45b26f36ef03",
+  "portableLock": "locks/serial@0.1.2.lock",
   "repository": "https://github.com/mali5820k/clyth-serial",
   "repositoryName": "clyth-serial",
   "scope": "Linux serial module and native helper sources.",
   "source": "https://github.com/mali5820k/clyth-serial/releases/download/v0.1.2/serial-0.1.2.zip",
-  "sourceBlake2b256": "f35928ae56ad615de68b0e703f159b684df7c3d5f0cd80e2947e24be204e8f68",
-  "sourceSha256": "cc6e161fe877a9e6673c7f102785b23c4fbb5d6ba03306d9b315a984cba317fb",
+  "sourceBlake2b256": "852d77119a4f3c0b4858f547f618effc0b0fec20040101cbdf6132cbdb899c74",
+  "sourceSha256": "8b8517392325b39f23f6380afb32443b80bdf3b8a634e87973a75692d2a574ea",
   "status": "experimental",
+  "upstreamSourceDirectory": "packages/incubator/serial",
+  "upstreamSourceRepository": "https://github.com/mali5820k/Cobralyth",
   "version": "0.1.2"
 }
